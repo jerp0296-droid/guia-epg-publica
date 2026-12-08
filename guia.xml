@@ -450,16 +450,6 @@
   <channel id="Zoom.co">
     <display-name lang="es">Zoom</display-name>
   </channel>
-  <programme start="20261208043000 -0500" stop="20261208050000 -0500" channel="24Horas.co">
-    <title lang="es">24 horas a la hora</title>
-    <desc lang="es">Noticiero, con despachos en directo y corresponsalías en todo el mundo.</desc>
-    <category lang="es">Interés general</category>
-  </programme>
-  <programme start="20261208050000 -0500" stop="20261208053000 -0500" channel="24Horas.co">
-    <title lang="es">24 horas a la hora</title>
-    <desc lang="es">Noticiero, con despachos en directo y corresponsalías en todo el mundo.</desc>
-    <category lang="es">Interés general</category>
-  </programme>
   <programme start="20261208053000 -0500" stop="20261208060000 -0500" channel="24Horas.co">
     <title lang="es">24 horas a la hora</title>
     <desc lang="es">Noticiero, con despachos en directo y corresponsalías en todo el mundo.</desc>
@@ -1115,16 +1105,6 @@
     <desc lang="es">Noticiero, con despachos en directo y corresponsalías en todo el mundo.</desc>
     <category lang="es">Interés general</category>
   </programme>
-  <programme start="20261208043000 -0500" stop="20261208045500 -0500" channel="A&amp;E.co">
-    <title lang="es">Ira en el camino</title>
-    <desc lang="es">En Florida, un automovilista juega carreras a más de ciento sesenta kilómetros por hora, con un motociclista. Luego, una pareja canadiense termina en un lago helado, al intentar tomar un atajo.</desc>
-    <category lang="es">Temporada 1 Episodio 4 - Casa rodante en llamas</category>
-  </programme>
-  <programme start="20261208045500 -0500" stop="20261208051500 -0500" channel="A&amp;E.co">
-    <title lang="es">Ira en el camino</title>
-    <desc lang="es">Un conductor impaciente de Oregón ataca a un ciclista en un semáforo. Luego, en Fort Lauderdale, una conductora persigue y embiste al auto que la golpeó. Además, un camionero ebrio aterra a unos viajeros en California.</desc>
-    <category lang="es">Temporada 1 Episodio 5 - ¿Sabes quién soy?</category>
-  </programme>
   <programme start="20261208051500 -0500" stop="20261208054000 -0500" channel="A&amp;E.co">
     <title lang="es">Ira en el camino</title>
     <desc lang="es">Un policía distraído atropella a un ciclista con su vehículo. Luego, una mujer es sorprendida mientras está rayando el coche de otra persona. Además, un motociclista se estrella en una zanja, tras ser embestido por un jeep.</desc>
@@ -1685,12 +1665,6 @@
     <desc lang="es">Los detectives de Tulsa se encuentran con un caso intrigante: deben resolver si la muerte de una joven fue producto de un asesinato o de un trágico error.</desc>
     <category lang="es">Temporada 23 Episodio 431 - Disparo ciego / Hermanos de armas</category>
   </programme>
-  <programme start="20261208043000 -0500" stop="20261208045500 -0500" channel="A&amp;EMundo.co">
-    <title lang="es">Ira en el camino</title>
-  </programme>
-  <programme start="20261208045500 -0500" stop="20261208051500 -0500" channel="A&amp;EMundo.co">
-    <title lang="es">Ira en el camino</title>
-  </programme>
   <programme start="20261208051500 -0500" stop="20261208054000 -0500" channel="A&amp;EMundo.co">
     <title lang="es">Ira en el camino</title>
   </programme>
@@ -1901,12 +1875,6 @@
   </programme>
   <programme start="20261210182000 -0500" stop="20261210191500 -0500" channel="A&amp;EMundo.co">
     <title lang="es">¿Quién da má$?</title>
-  </programme>
-  <programme start="20261208042400 -0500" stop="20261208044800 -0500" channel="AdultSwim.co">
-    <title lang="es">Teen titans</title>
-  </programme>
-  <programme start="20261208044800 -0500" stop="20261208051000 -0500" channel="AdultSwim.co">
-    <title lang="es">Justicia joven</title>
   </programme>
   <programme start="20261208051000 -0500" stop="20261208053400 -0500" channel="AdultSwim.co">
     <title lang="es">Justicia joven</title>
@@ -2367,12 +2335,6 @@
   <programme start="20261210185300 -0500" stop="20261210191800 -0500" channel="AdultSwim.co">
     <title lang="es">Dragon Ball Z</title>
   </programme>
-  <programme start="20261208043000 -0500" stop="20261208050000 -0500" channel="AMC.co">
-    <title lang="es">Planet Action</title>
-  </programme>
-  <programme start="20261208050000 -0500" stop="20261208053000 -0500" channel="AMC.co">
-    <title lang="es">Infomercial</title>
-  </programme>
   <programme start="20261208053000 -0500" stop="20261208060000 -0500" channel="AMC.co">
     <title lang="es">Infomercial</title>
   </programme>
@@ -2594,9 +2556,6 @@
   </programme>
   <programme start="20261211172500 -0500" stop="20261211200000 -0500" channel="AMC.co">
     <title lang="es">Hulk</title>
-  </programme>
-  <programme start="20261208041500 -0500" stop="20261208050500 -0500" channel="AMCSeries.co">
-    <title lang="es">The Walking Dead</title>
   </programme>
   <programme start="20261208050500 -0500" stop="20261208060500 -0500" channel="AMCSeries.co">
     <title lang="es">The Walking Dead</title>
@@ -2909,10 +2868,6 @@
   </programme>
   <programme start="20261211184500 -0500" stop="20261211193500 -0500" channel="AMCSeries.co">
     <title lang="es">Crímenes reales: ¿Sucedió aquí?</title>
-  </programme>
-  <programme start="20261208041500 -0500" stop="20261208050500 -0500" channel="AMCSERIES.ar">
-    <title lang="es">The Walking Dead</title>
-    <desc lang="es">Serie que presenta la aclamada serie de historietas de Robert Kirkman con el mismo nombre donde un Sheriff se ve en un mundo lleno de Zombies.</desc>
   </programme>
   <programme start="20261208050500 -0500" stop="20261208060500 -0500" channel="AMCSERIES.ar">
     <title lang="es">The Walking Dead</title>
@@ -3283,10 +3238,13 @@
     <title lang="es">The Walking Dead</title>
     <desc lang="es">Serie que presenta la aclamada serie de historietas de Robert Kirkman con el mismo nombre donde un Sheriff se ve en un mundo lleno de Zombies.</desc>
   </programme>
-  <programme start="20261208033600 -0500" stop="20261208043600 -0500" channel="AnimalPlanet.co">
-    <title lang="es">Dr. Jeff, veterinario</title>
-    <desc lang="es">El Dr. Jeff y su equipo se dirigen a Rumania para ayudar con un problema con perros de la calle. Jeff se ocupa de una cirugía compleja para ayudar a un perro a recuperar la audición.</desc>
-    <category lang="es">Temporada 4 Episodio 10 - Lejos de casa</category>
+  <programme start="20261212004000 -0500" stop="20261212014000 -0500" channel="AMCSERIES.ar">
+    <title lang="es">The Walking Dead</title>
+    <desc lang="es">Serie que presenta la aclamada serie de historietas de Robert Kirkman con el mismo nombre donde un Sheriff se ve en un mundo lleno de Zombies.</desc>
+  </programme>
+  <programme start="20261212014000 -0500" stop="20261212023500 -0500" channel="AMCSERIES.ar">
+    <title lang="es">The Walking Dead</title>
+    <desc lang="es">Serie que presenta la aclamada serie de historietas de Robert Kirkman con el mismo nombre donde un Sheriff se ve en un mundo lleno de Zombies.</desc>
   </programme>
   <programme start="20261208043600 -0500" stop="20261208060000 -0500" channel="AnimalPlanet.co">
     <title lang="es">Mascotas revoltosas</title>
@@ -4433,11 +4391,6 @@
   <programme start="20261211184500 -0500" stop="20261211194500 -0500" channel="Atreseries.co">
     <title lang="es">Travesía</title>
   </programme>
-  <programme start="20261208040500 -0500" stop="20261208050000 -0500" channel="AXN.co">
-    <title lang="es">Wild Cards</title>
-    <desc lang="es">El desenlace de Varga estalla cuando Max es secuestrado, que obliga a Ellis a aliarse con su familia de estafadores para llevar a cabo el trabajo de Varga, culminando en un enfrentamiento mortal con el propio cerebro de la operación.</desc>
-    <category lang="es">Temporada 3 Episodio 10 - Now You Steal Me</category>
-  </programme>
   <programme start="20261208050000 -0500" stop="20261208060000 -0500" channel="AXN.co">
     <title lang="es">Hawaii-Five-O</title>
     <desc lang="es">Un enemigo del pasado de Danny viene a la isla en busca de venganza. La vida de la hija de Danny, Grace, podría estar en la balanza.</desc>
@@ -5114,9 +5067,6 @@
   <programme start="20261210180000 -0500" stop="20261210190000 -0500" channel="AzCorazon.co">
     <title lang="es">La mujer de Judas</title>
   </programme>
-  <programme start="20261208040000 -0500" stop="20261208050000 -0500" channel="AzMundo.co">
-    <title lang="es">Rutas de la Vida</title>
-  </programme>
   <programme start="20261208050000 -0500" stop="20261208060000 -0500" channel="AzMundo.co">
     <title lang="es">Lo que la gente cuenta</title>
   </programme>
@@ -5291,51 +5241,6 @@
   </programme>
   <programme start="20261210173000 -0500" stop="20261210193000 -0500" channel="AzMundo.co">
     <title lang="es">Acércate a Rocío</title>
-  </programme>
-  <programme start="20261208042900 -0500" stop="20261208043400 -0500" channel="BabyTV.co">
-    <title lang="es">LaLe Ki LoLu</title>
-  </programme>
-  <programme start="20261208043400 -0500" stop="20261208044000 -0500" channel="BabyTV.co">
-    <title lang="es">LaLe Ki LoLu</title>
-  </programme>
-  <programme start="20261208044000 -0500" stop="20261208044200 -0500" channel="BabyTV.co">
-    <title lang="es">Canciones &amp; rimas</title>
-  </programme>
-  <programme start="20261208044200 -0500" stop="20261208044400 -0500" channel="BabyTV.co">
-    <title lang="es">Canciones &amp; rimas</title>
-  </programme>
-  <programme start="20261208044400 -0500" stop="20261208044900 -0500" channel="BabyTV.co">
-    <title lang="es">Viajeros</title>
-  </programme>
-  <programme start="20261208044900 -0500" stop="20261208045400 -0500" channel="BabyTV.co">
-    <title lang="es">Pix y Leo</title>
-  </programme>
-  <programme start="20261208045400 -0500" stop="20261208045700 -0500" channel="BabyTV.co">
-    <title lang="es">Mowgli, bienvenido a la selva</title>
-  </programme>
-  <programme start="20261208045700 -0500" stop="20261208050300 -0500" channel="BabyTV.co">
-    <title lang="es">Bienvenidos a la isla</title>
-  </programme>
-  <programme start="20261208050300 -0500" stop="20261208050800 -0500" channel="BabyTV.co">
-    <title lang="es">Bienvenidos a la isla</title>
-  </programme>
-  <programme start="20261208050800 -0500" stop="20261208051000 -0500" channel="BabyTV.co">
-    <title lang="es">Canciones &amp; rimas</title>
-  </programme>
-  <programme start="20261208051000 -0500" stop="20261208051100 -0500" channel="BabyTV.co">
-    <title lang="es">Canciones &amp; rimas</title>
-  </programme>
-  <programme start="20261208051100 -0500" stop="20261208051200 -0500" channel="BabyTV.co">
-    <title lang="es">Canciones &amp; rimas</title>
-  </programme>
-  <programme start="20261208051200 -0500" stop="20261208051500 -0500" channel="BabyTV.co">
-    <title lang="es">Canciones &amp; rimas</title>
-  </programme>
-  <programme start="20261208051500 -0500" stop="20261208052100 -0500" channel="BabyTV.co">
-    <title lang="es">Mini Matinee</title>
-  </programme>
-  <programme start="20261208052100 -0500" stop="20261208052700 -0500" channel="BabyTV.co">
-    <title lang="es">Mini Matinee</title>
   </programme>
   <programme start="20261208052700 -0500" stop="20261208053300 -0500" channel="BabyTV.co">
     <title lang="es">Mini Matinee</title>
@@ -9207,19 +9112,6 @@
   <programme start="20261211185900 -0500" stop="20261211190200 -0500" channel="BabyTV.co">
     <title lang="es">Cierra tus ojos</title>
   </programme>
-  <programme start="20261208043000 -0500" stop="20261208045500 -0500" channel="BBCWorld.co">
-    <title lang="es">BBC News</title>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261208045500 -0500" stop="20261208050000 -0500" channel="BBCWorld.co">
-    <title lang="es">A Taste of...</title>
-    <desc lang="es">Kate Hardie Buckley explora algunas de las ciudades con la comida más sabrosa del mundo.En cada destino se adentra en los mercados, restaurantes y cocinas callejeras que definen la identidad culinaria local</desc>
-    <category lang="es">Episodio 2 - Lisbon: Going Back to Your Roots</category>
-  </programme>
-  <programme start="20261208050000 -0500" stop="20261208053000 -0500" channel="BBCWorld.co">
-    <title lang="es">BBC News</title>
-    <category lang="es">Noticiero</category>
-  </programme>
   <programme start="20261208053000 -0500" stop="20261208060000 -0500" channel="BBCWorld.co">
     <title lang="es">BBC News</title>
     <category lang="es">Noticiero</category>
@@ -10317,11 +10209,6 @@
     <desc lang="es">Presenta una serie de entrevistas con expertos y ejemplos reales de IA en acción para conocer su impacto en diversas industrias y explorar los desafíos asociados a la IA y a su potencial futuro.</desc>
     <category lang="es">Entrevista</category>
   </programme>
-  <programme start="20261208040000 -0500" stop="20261208050000 -0500" channel="Bloomberg.co">
-    <title lang="es">The Pulse</title>
-    <desc lang="es">Francine Lacqua te presenta las informaciones y noticias más relevantes, así como también sus comentarios y análisis, sobre el acontecer relacionado al complejo mundo de los negocios en Europa.</desc>
-    <category lang="es">Economía</category>
-  </programme>
   <programme start="20261208050000 -0500" stop="20261208060000 -0500" channel="Bloomberg.co">
     <title lang="es">Bloomberg Brief</title>
     <desc lang="es">Noticias, datos y análisis de mercado que necesitas para marcar tu agenda.</desc>
@@ -10661,11 +10548,6 @@
     <title lang="es">A confirmar</title>
     <desc lang="es">Programación a confirmar.</desc>
     <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261208040000 -0500" stop="20261208050000 -0500" channel="Cablenoticias.co">
-    <title lang="es">Hoy en el mundo</title>
-    <desc lang="es">Un segmento dedicado a destacar los hechos informativos más destacados que se generan en el ámbito internacional, de una manera ágil, dinámica y elocuente, de la mano de Johan Rendón.</desc>
-    <category lang="es">Periodístico</category>
   </programme>
   <programme start="20261208050000 -0500" stop="20261208060000 -0500" channel="Cablenoticias.co">
     <title lang="es">Cable noticias - Edición central</title>
@@ -11158,11 +11040,6 @@
     <title lang="es">Deportes Cablenoticias</title>
     <desc lang="es">Los acontecimientos deportivos más importantes de Colombia y el mundo, solo en Deportes Cablenoticias. Contados desde el lugar de los hechos, con un lenguaje claro y preciso.</desc>
     <category lang="es">Deportes Cablenoticias</category>
-  </programme>
-  <programme start="20261208043000 -0500" stop="20261208050000 -0500" channel="Canal1.co">
-    <title lang="es">Fin de transmisión</title>
-    <desc lang="es">Fin de transmisión.</desc>
-    <category lang="es">Variedades</category>
   </programme>
   <programme start="20261208050000 -0500" stop="20261208060000 -0500" channel="Canal1.co">
     <title lang="es">Despertar de la fe</title>
@@ -12926,16 +12803,6 @@
     <title lang="es">Mañanitas a Santa María de Guadalupe y misa solemne</title>
     <category lang="es">Religioso</category>
   </programme>
-  <programme start="20261208043000 -0500" stop="20261208050000 -0500" channel="CanalInstitucional.co">
-    <title lang="es">RT reporta</title>
-    <desc lang="es">Un programa que permite conocer, a través de la mirada de los periodistas que hacen RT, qué ocurre delante y detrás de las cámaras en cada lugar del mundo donde suceden los hechos que se convierten en noticia.</desc>
-    <category lang="es">Interés general</category>
-  </programme>
-  <programme start="20261208050000 -0500" stop="20261208053000 -0500" channel="CanalInstitucional.co">
-    <title lang="es">RT entrevista</title>
-    <desc lang="es">Políticos, deportistas, artistas y personas de las más variadas esferas son quienes te contarán historias de su vida en una serie de segmentos de entrevista. Descubriremos el lado desconocido de gente famosa y los cuentos de los ídolos.</desc>
-    <category lang="es">Entrevista</category>
-  </programme>
   <programme start="20261208053000 -0500" stop="20261208060000 -0500" channel="CanalInstitucional.co">
     <title lang="es">NCC</title>
     <desc lang="es">El NCC es una ventana para el conocimiento, el progreso y el trabajo que las comunidades de investigación, artísticas y científicas realizan día a día, en su propio campo de acción, para beneficio de las poblaciones iberoamericanas.</desc>
@@ -13667,11 +13534,6 @@
     <desc lang="es">Historias reales que cuentan otra forma de vivir y de ver la vida. Documentales que cuentan los sucesos que han marcado la historia de nuestro país.</desc>
     <category lang="es">Documental</category>
   </programme>
-  <programme start="20261208000000 -0500" stop="20261208050000 -0500" channel="CanalTR3CE.co">
-    <title lang="es">Playlist</title>
-    <desc lang="es">100% de música, 100% de vídeoclipes.</desc>
-    <category lang="es">Musical</category>
-  </programme>
   <programme start="20261208050000 -0500" stop="20261208060000 -0500" channel="CanalTR3CE.co">
     <title lang="es">Somos región</title>
     <desc lang="es">Cuenta las historias de la gente que habita y construye una porción de Colombia. Las crónicas detrás de las regiones, las memorias que tejen la vida cotidiana y los paisajes son la materia prima de este espacio.</desc>
@@ -14148,16 +14010,6 @@
     <title lang="es">Playlist</title>
     <desc lang="es">100% de música, 100% de vídeoclipes.</desc>
     <category lang="es">Musical</category>
-  </programme>
-  <programme start="20261208043000 -0500" stop="20261208050000 -0500" channel="CanalTRO.co">
-    <title lang="es">Profetas de la fe</title>
-    <desc lang="es">Mentalistas,videntes y sanadores,intérpretes llenos d eun legado de maestría y ciencias esótericas.</desc>
-    <category lang="es">Episodio 144</category>
-  </programme>
-  <programme start="20261208050000 -0500" stop="20261208053000 -0500" channel="CanalTRO.co">
-    <title lang="es">El santo rosario</title>
-    <desc lang="es">Meditación de los Misterios del Rosario para rezar a la Madre del Cielo.</desc>
-    <category lang="es">- Dolorosos</category>
   </programme>
   <programme start="20261208053000 -0500" stop="20261208060000 -0500" channel="CanalTRO.co">
     <title lang="es">Tras la huella del cacao</title>
@@ -14954,11 +14806,6 @@
     <desc lang="es">Un programa de entretenimiento en el que estudiantes se enfrentan en pruebas de conocimiento y desafíos físicos que ponen a prueba mente y cuerpo. Cada episodio es un enfrentamiento lleno de energía, fuerza y estrategía entre adoleslcentes.</desc>
     <category lang="es">Episodio 72</category>
   </programme>
-  <programme start="20261208011500 -0500" stop="20261208053000 -0500" channel="Caracol.co">
-    <title lang="es">También caerás</title>
-    <desc lang="es">Es un programa de humor que lleva a las cámaras escondidas a otro nivel, poniendo a la gente común y corriente en situaciones extremadamente divertidas, mientras se graban sus reacciones espontáneas e impredecibles secretamente.</desc>
-    <category lang="es">Entretenimientos</category>
-  </programme>
   <programme start="20261208053000 -0500" stop="20261208070000 -0500" channel="Caracol.co">
     <title lang="es">Cuentos de los hermanos Grimm</title>
     <desc lang="es">Serie animada que recoge cada uno de los cuentos y fábulas clásicas creadas por los famosos hermanos Grimm, entre ellos, Blancanieves, Rumpelstiltskin, Hansel y Gretel y Caperucita Roja, y muchos otros.</desc>
@@ -15302,36 +15149,6 @@
     <title lang="es">El diario de Diana</title>
     <desc lang="es">Presenta diferentes secciones y entrevistas enfocadas al bienestar del ser, crecimiento personal, buen vivir, reflexiones y felicidad.</desc>
     <category lang="es">Magazine</category>
-  </programme>
-  <programme start="20261208042300 -0500" stop="20261208043400 -0500" channel="CartoonNetwork.co">
-    <title lang="es">El mundo de Craig</title>
-    <desc lang="es">Comienza el viaje hacia el Corazón del Bosque.</desc>
-    <category lang="es">Temporada 5 Episodio 7 - Armando las piezas</category>
-  </programme>
-  <programme start="20261208043400 -0500" stop="20261208044500 -0500" channel="CartoonNetwork.co">
-    <title lang="es">El mundo de Craig</title>
-    <desc lang="es">Craig se embarca en un alucinante viaje mientras trata de comer la golosina más ácida del Arroyo.</desc>
-    <category lang="es">Temporada 2 Episodio 5 - Dulce ácido</category>
-  </programme>
-  <programme start="20261208044500 -0500" stop="20261208044900 -0500" channel="CartoonNetwork.co">
-    <title lang="es">El mundo de Craig</title>
-    <desc lang="es">Con la esperanza de reparar su fuerte, Craig consigue la ayuda de los 10 Speeds para llevarlos hasta la legendaria pila de basura.</desc>
-    <category lang="es">Temporada 1 Episodio 5 - Demasiados tesoros</category>
-  </programme>
-  <programme start="20261208044900 -0500" stop="20261208050100 -0500" channel="CartoonNetwork.co">
-    <title lang="es">El mundo de Craig</title>
-    <desc lang="es">Craig participa de un peligroso concurso de miradas, con la esperanza de ganar otro de los cubos de Kenneth.</desc>
-    <category lang="es">Temporada 4 Episodio 24 - El ojón</category>
-  </programme>
-  <programme start="20261208050100 -0500" stop="20261208051100 -0500" channel="CartoonNetwork.co">
-    <title lang="es">Los Jóvenes Titanes en acción</title>
-    <desc lang="es">Starfire quiere batir un record mundial, y por eso decide dejarse crecer las uñas.</desc>
-    <category lang="es">Temporada 6 Episodio 10 - Libro de récords</category>
-  </programme>
-  <programme start="20261208051100 -0500" stop="20261208052400 -0500" channel="CartoonNetwork.co">
-    <title lang="es">Los Jóvenes Titanes en acción</title>
-    <desc lang="es">Hermano Sangre lleva a los Titanes a juicio por su reciente destrucción de Jump City.</desc>
-    <category lang="es">Temporada 3 Episodio 12 - Una farsa</category>
   </programme>
   <programme start="20261208052400 -0500" stop="20261208053500 -0500" channel="CartoonNetwork.co">
     <title lang="es">Los Jóvenes Titanes en acción</title>
@@ -17441,36 +17258,6 @@
     <title lang="es">Escandalosos</title>
     <desc lang="es">Se desata una tormenta y los Osos están en distintos lugares. Pardo cuida a las Guardabosques de la Amapola. Panda queda varado con Charlie en su auto. Y Chloe y Polar están en la ciudad, buscando alguien que los lleve a su casa.</desc>
     <category lang="es">Temporada 3 Episodio 39 - Huracán Hal</category>
-  </programme>
-  <programme start="20261208043100 -0500" stop="20261208043800 -0500" channel="Cartoonito.co">
-    <title lang="es">Pocoyó</title>
-    <desc lang="es">Pocoyó y Pato están jugando con su amigo marciano. Construyen una nave espacial con cajas y fingen que navegan por el espacio entre planetas y estrellas. Hasta que los padres del marciano llegan para irse a su verdero hogar.</desc>
-    <category lang="es">Temporada 3 Episodio 9 - Misión espacial</category>
-  </programme>
-  <programme start="20261208043800 -0500" stop="20261208044500 -0500" channel="Cartoonito.co">
-    <title lang="es">Pocoyó</title>
-    <desc lang="es">Los autobuses del parque de atracciones van a rebosar, así que Nina hace diminutos a todos los amigos. ¡Ahora cualquier objeto corriente puede ser una atracción!</desc>
-    <category lang="es">Temporada 4 Episodio 22 - El pequeño parque de atracciones</category>
-  </programme>
-  <programme start="20261208044500 -0500" stop="20261208045300 -0500" channel="Cartoonito.co">
-    <title lang="es">Pocoyó</title>
-    <desc lang="es">Elly le enseña piano a Pocoyó él inventa su propia forma de tocar, llena de emoción.</desc>
-    <category lang="es">Temporada 6 Episodio 4 - Corazón de metal</category>
-  </programme>
-  <programme start="20261208045300 -0500" stop="20261208050000 -0500" channel="Cartoonito.co">
-    <title lang="es">Pocoyó</title>
-    <desc lang="es">Loula tiene pulgas, así que Nina usa su rayo reductor para intentar que dejen en paz a la perrita. Sin embargo, resulta que las pulgas han montado una fiesta tremenda. ¿Conseguirán nuestros amigos que Loula deje de rascarse?</desc>
-    <category lang="es">Temporada 4 Episodio 11 - Rasca y baila</category>
-  </programme>
-  <programme start="20261208050000 -0500" stop="20261208050800 -0500" channel="Cartoonito.co">
-    <title lang="es">Pocoyó</title>
-    <desc lang="es">Pato acaba de terminar de ordenar su habitación cuando llegan Elly y Pocoyó para jugar. Después de sacar todos los juguetes y libros del camino, corren al parque sin ordenar el lugar.</desc>
-    <category lang="es">Temporada 4 Episodio 36 - A ordenar</category>
-  </programme>
-  <programme start="20261208050800 -0500" stop="20261208053200 -0500" channel="Cartoonito.co">
-    <title lang="es">La casa de muñecas de Gabby</title>
-    <desc lang="es">Ella es brillante. Ella es glamorosa. Ella es Fluffy Flufferton, la estrella pop más maulladora. Únete a la pandilla mientras la ayudan a sacudir las cosas antes de un gran concierto.</desc>
-    <category lang="es">Temporada 4 Episodio 4 - Suave esponjosa</category>
   </programme>
   <programme start="20261208053200 -0500" stop="20261208053900 -0500" channel="Cartoonito.co">
     <title lang="es">Mundo Bita: ¡Imagínate!</title>
@@ -20977,9 +20764,6 @@
     <desc lang="es">Claire Carpenter se encuentra cara a cara con su rival Mikayla Michaels, y la noticia de que el campamento de natación se cerrará si su equipo pierde el próximo encuentro. Claire debe superar un miedo secreto y redescubrir su pasión.</desc>
     <category lang="es">Swimming for GoldDrama / 2020 / 5.5</category>
   </programme>
-  <programme start="20261208032000 -0500" stop="20261208052500 -0500" channel="Cinelatino.co">
-    <title lang="es">Café con sabor a mi tierra</title>
-  </programme>
   <programme start="20261208052500 -0500" stop="20261208070000 -0500" channel="Cinelatino.co">
     <title lang="es">Lo más sencillo es complicarlo todo</title>
     <desc lang="es">Renata está enamorada del mejor amigo de su medio hermano. Ahora que está por cumplir 18, solo será de formalizar su relación… o eso es lo que ella cree.</desc>
@@ -21095,9 +20879,6 @@
   </programme>
   <programme start="20261210185500 -0500" stop="20261210203500 -0500" channel="Cinelatino.co">
     <title lang="es">Cometa</title>
-  </programme>
-  <programme start="20261208025800 -0500" stop="20261208045000 -0500" channel="Cinemax.co">
-    <title lang="es">Ex-Máquina</title>
   </programme>
   <programme start="20261208045000 -0500" stop="20261208053500 -0500" channel="Cinemax.co">
     <title lang="es">7 días en el infierno</title>
@@ -21266,11 +21047,6 @@
   </programme>
   <programme start="20261211174400 -0500" stop="20261211193700 -0500" channel="Cinemax.co">
     <title lang="es">Jumanji: En la selva</title>
-  </programme>
-  <programme start="20261208033000 -0500" stop="20261208050000 -0500" channel="Citytv.co">
-    <title lang="es">Fuera del aire</title>
-    <desc lang="es">Un programa sin contenido ni programación.</desc>
-    <category lang="es">Interés general</category>
   </programme>
   <programme start="20261208050000 -0500" stop="20261208060000 -0500" channel="Citytv.co">
     <title lang="es">Ninja Kamui</title>
@@ -21652,9 +21428,6 @@
     <desc lang="es">Un espacio que presenta diversos contenidos comercial y de compra y venta de producto y servicios.</desc>
     <category lang="es">Interés general</category>
   </programme>
-  <programme start="20261208040000 -0500" stop="20261208050000 -0500" channel="CNN.co">
-    <title lang="es">CNN Newsroom</title>
-  </programme>
   <programme start="20261208050000 -0500" stop="20261208060000 -0500" channel="CNN.co">
     <title lang="es">CNN Headline Express</title>
   </programme>
@@ -21975,11 +21748,6 @@
   </programme>
   <programme start="20261211180000 -0500" stop="20261211190000 -0500" channel="CNN.co">
     <title lang="es">The Brief With Jim Sciutto</title>
-  </programme>
-  <programme start="20261208040000 -0500" stop="20261208050000 -0500" channel="CNNenEspanol.co">
-    <title lang="es">Directo USA</title>
-    <desc lang="es">Directo USA es su conexión directa a las noticias clave relacionadas con Estados Unidos. Desde la sede central de CNN en Atlanta, cubre los aspectos sobresalientes de las noticias en Estados Unidos.</desc>
-    <category lang="es">Noticiero</category>
   </programme>
   <programme start="20261208050000 -0500" stop="20261208060000 -0500" channel="CNNenEspanol.co">
     <title lang="es">Perspectivas de México</title>
@@ -22450,21 +22218,6 @@
     <title lang="es">Directo USA</title>
     <desc lang="es">Directo USA es su conexión directa a las noticias clave relacionadas con Estados Unidos. Desde la sede central de CNN en Atlanta, cubre los aspectos sobresalientes de las noticias en Estados Unidos.</desc>
     <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261208041000 -0500" stop="20261208043500 -0500" channel="ComedyCentral.co">
-    <title lang="es">Key &amp; Peele</title>
-    <desc lang="es">Neil deGrasse Tyson se relaja en su casa. Luego, Keegan debe mantenerse compuesto en una entrevista de trabajo. Además, un sastre lidia con un cliente lleno de gases.</desc>
-    <category lang="es">Temporada 4 Episodio 20 - El especial 420</category>
-  </programme>
-  <programme start="20261208043500 -0500" stop="20261208050000 -0500" channel="ComedyCentral.co">
-    <title lang="es">Broad City</title>
-    <desc lang="es">Abbi e Ilana atraviesan algunos problemas de vestimenta, de camino a la muestra de arte de una amiga. Pero luego, se encuentran desesperadas por encontrar el baño público.</desc>
-    <category lang="es">Temporada 3 Episodio 1 - Encadenadas</category>
-  </programme>
-  <programme start="20261208050000 -0500" stop="20261208052000 -0500" channel="ComedyCentral.co">
-    <title lang="es">Broad City</title>
-    <desc lang="es">Abbi tiene que fingir ser Ilana para cubrirla en un turno en la cooperativa orgánica, e Ilana viaja a Long Island para una cita importante con el médico.</desc>
-    <category lang="es">Temporada 3 Episodio 2 - Cooperativa</category>
   </programme>
   <programme start="20261208052000 -0500" stop="20261208054500 -0500" channel="ComedyCentral.co">
     <title lang="es">Idiotas por accidente</title>
@@ -23801,21 +23554,6 @@
   <programme start="20261210183000 -0500" stop="20261210193000 -0500" channel="ConcertChannel.co">
     <title lang="es">Bâtiment B.</title>
   </programme>
-  <programme start="20261208043000 -0500" stop="20261208045000 -0500" channel="Cristovision.co">
-    <title lang="es">A confirmar</title>
-    <desc lang="es">Programación a confirmar.</desc>
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261208045000 -0500" stop="20261208050000 -0500" channel="Cristovision.co">
-    <title lang="es">Santo Rosario</title>
-    <desc lang="es">Rezo del Santo Rosario y recorrida por diferentes templos.</desc>
-    <category lang="es">Religioso</category>
-  </programme>
-  <programme start="20261208050000 -0500" stop="20261208053000 -0500" channel="Cristovision.co">
-    <title lang="es">Santo Rosario</title>
-    <desc lang="es">Rezo del Santo Rosario y recorrida por diferentes templos.</desc>
-    <category lang="es">Religioso</category>
-  </programme>
   <programme start="20261208053000 -0500" stop="20261208054000 -0500" channel="Cristovision.co">
     <title lang="es">Liturgia de las Horas - Laudes</title>
     <desc lang="es">Acompáñanos en este momento de fe, reflexión y oración.</desc>
@@ -23826,80 +23564,91 @@
     <desc lang="es">Acompáñanos en este momento de fe, reflexión y oración.</desc>
     <category lang="es">Religioso</category>
   </programme>
-  <programme start="20261208060000 -0500" stop="20261208063000 -0500" channel="Cristovision.co">
-    <title lang="es">Coronilla</title>
-    <desc lang="es">Momento de oración y adoración al Santísimo a través del canto y la alabanza al señor de la Misericordia.</desc>
-    <category lang="es">Religioso</category>
-  </programme>
-  <programme start="20261208063000 -0500" stop="20261208074000 -0500" channel="Cristovision.co">
+  <programme start="20261208060000 -0500" stop="20261208070000 -0500" channel="Cristovision.co">
     <title lang="es">Llena tu día de Dios</title>
     <desc lang="es">Un espacio diario de oración y reflexión matutina.</desc>
     <category lang="es">Religioso</category>
   </programme>
-  <programme start="20261208074000 -0500" stop="20261208083000 -0500" channel="Cristovision.co">
+  <programme start="20261208070000 -0500" stop="20261208080000 -0500" channel="Cristovision.co">
+    <title lang="es">Sagrada Eucaristía en la Solemnidad de la Inmaculada Concepción Bienaventura Virgen María</title>
+    <category lang="es">Religioso</category>
+  </programme>
+  <programme start="20261208080000 -0500" stop="20261208082000 -0500" channel="Cristovision.co">
+    <title lang="es">Pauta comercial</title>
+    <desc lang="es">Un espacio que ofrece información sobre productos y servicios disponibles para su adquisición.</desc>
+    <category lang="es">Publicidad</category>
+  </programme>
+  <programme start="20261208082000 -0500" stop="20261208090000 -0500" channel="Cristovision.co">
     <title lang="es">Taller de oración</title>
     <desc lang="es">A través del evangelio se busca que las personas aprendan diferentes maneras de orar y meditar para su encuentro con el Señor.</desc>
     <category lang="es">Religioso</category>
   </programme>
-  <programme start="20261208083000 -0500" stop="20261208092000 -0500" channel="Cristovision.co">
-    <title lang="es">Sagrada eucaristía</title>
-    <desc lang="es">Espacio de oración en el que se recibe la palabra de Dios con el fin de estar preparados para acoger el cuerpo y sangre de Jesús, y vivir plenamente la reconciliación.</desc>
-    <category lang="es">Religioso</category>
-  </programme>
-  <programme start="20261208092000 -0500" stop="20261208094000 -0500" channel="Cristovision.co">
+  <programme start="20261208090000 -0500" stop="20261208092000 -0500" channel="Cristovision.co">
     <title lang="es">Pauta comercial</title>
     <desc lang="es">Un espacio que ofrece información sobre productos y servicios disponibles para su adquisición.</desc>
     <category lang="es">Publicidad</category>
   </programme>
-  <programme start="20261208094000 -0500" stop="20261208115000 -0500" channel="Cristovision.co">
-    <title lang="es">Entre amigos</title>
-    <desc lang="es">Magazín donde se abordan diferentes temas de interés, actualidad y formación en la fe, con diferentes enfoques por día, lunes de pareja, martes de Familia, miércoles de jóvenes y niños, jueves de Iglesia y viernes culturales.</desc>
-    <category lang="es">Magazine</category>
-  </programme>
-  <programme start="20261208115000 -0500" stop="20261208120000 -0500" channel="Cristovision.co">
-    <title lang="es">Intenciones de eucaristía</title>
-    <desc lang="es">Un espacio de contenido religioso para reflexionar y conectar con la fe, la espiritualidad y la oración.</desc>
+  <programme start="20261208092000 -0500" stop="20261208100000 -0500" channel="Cristovision.co">
+    <title lang="es">Villancicos Cristovisión</title>
+    <desc lang="es">En estas fechas de paz, unión, amor y esperanza, adornamos nuestra programación y tus festividades, con bellos villancicos navideños que llevan el mensaje de fe profesado por nuestro padre celestial.</desc>
     <category lang="es">Religioso</category>
   </programme>
-  <programme start="20261208120000 -0500" stop="20261208124000 -0500" channel="Cristovision.co">
-    <title lang="es">Sagrada eucaristía</title>
-    <desc lang="es">Espacio de oración en el que se recibe la palabra de Dios con el fin de estar preparados para acoger el cuerpo y sangre de Jesús, y vivir plenamente la reconciliación.</desc>
+  <programme start="20261208100000 -0500" stop="20261208110000 -0500" channel="Cristovision.co">
+    <title lang="es">Reflexiones CTV</title>
+    <desc lang="es">Emisión que pretende introducirnos como discípulos de Jesucristo en un clima de discernimiento a la luz del Espíritu Santo, que nos brinda la vida en abundancia, con mensajes inspiradores que llegan al alma.</desc>
+    <category lang="es">- Llena de gracia</category>
+  </programme>
+  <programme start="20261208110000 -0500" stop="20261208112000 -0500" channel="Cristovision.co">
+    <title lang="es">Novena a La Virgen de Guadalupe</title>
+    <desc lang="es">Reunídos en un momento de fe.</desc>
     <category lang="es">Religioso</category>
   </programme>
-  <programme start="20261208124000 -0500" stop="20261208130000 -0500" channel="Cristovision.co">
-    <title lang="es">Pauta comercial</title>
-    <desc lang="es">Un espacio que ofrece información sobre productos y servicios disponibles para su adquisición.</desc>
-    <category lang="es">Publicidad</category>
+  <programme start="20261208112000 -0500" stop="20261208113000 -0500" channel="Cristovision.co">
+    <title lang="es">Ángelus desde el Vaticano</title>
+    <desc lang="es">Desde el Vaticano, recibe el mensaje y bendición del Santo Papa León XIV durante el Ángelus. En este, se recuerda la anunciación y encarnación del verbo Jesús.</desc>
+    <category lang="es">Religioso</category>
+  </programme>
+  <programme start="20261208113000 -0500" stop="20261208120000 -0500" channel="Cristovision.co">
+    <title lang="es">Acto de veneración a la Inmaculada en la Plaza de España por el sumo pontífice León XIV</title>
+    <category lang="es">Religioso</category>
+  </programme>
+  <programme start="20261208120000 -0500" stop="20261208130000 -0500" channel="Cristovision.co">
+    <title lang="es">Sagrada Eucaristía en la Solemnidad de la Inmaculada Concepción Bienaventura Virgen María</title>
+    <category lang="es">Religioso</category>
   </programme>
   <programme start="20261208130000 -0500" stop="20261208132000 -0500" channel="Cristovision.co">
-    <title lang="es">Noticiero Tierra Santa</title>
-    <desc lang="es">Noticias de interés católico desde Medio Oriente, destaca los acontecimientos más importantes para los católicos del mundo.</desc>
-    <category lang="es">Noticiero</category>
+    <title lang="es">Pauta comercial</title>
+    <desc lang="es">Un espacio que ofrece información sobre productos y servicios disponibles para su adquisición.</desc>
+    <category lang="es">Publicidad</category>
   </programme>
-  <programme start="20261208132000 -0500" stop="20261208140000 -0500" channel="Cristovision.co">
-    <title lang="es">Noticiero Cristovisión - Emisión central</title>
-    <desc lang="es">Un espacio de contenido religioso con toda la información y actualidad que los fieles necesitan saber.</desc>
-    <category lang="es">Noticiero</category>
+  <programme start="20261208132000 -0500" stop="20261208134000 -0500" channel="Cristovision.co">
+    <title lang="es">Novena a La Virgen de Guadalupe</title>
+    <desc lang="es">Reunídos en un momento de fe.</desc>
+    <category lang="es">- Día 6</category>
   </programme>
-  <programme start="20261208140000 -0500" stop="20261208150000 -0500" channel="Cristovision.co">
-    <title lang="es">Al taller</title>
-    <desc lang="es">Taller de formación en temas referentes a la iglesia que contribuye a nuestras vidas y a nuestra fe, con un lenguaje sencillo que permita el fácil entendimiento de estos temas.</desc>
-    <category lang="es">Religioso</category>
+  <programme start="20261208134000 -0500" stop="20261208143000 -0500" channel="Cristovision.co">
+    <title lang="es">Predicaciones Cristovisión</title>
+    <desc lang="es">Diferentes sacerdotes, frailes, hermanas, misioneros y laicos lideran este espacio dedicado a la oración, meditación y contemplación de la Palabra de Cristo. El público podrá disfrutar de un momento para reencontrarse con Dios.</desc>
+    <category lang="es">- Preparada para el espiritu</category>
   </programme>
-  <programme start="20261208150000 -0500" stop="20261208154000 -0500" channel="Cristovision.co">
+  <programme start="20261208143000 -0500" stop="20261208150000 -0500" channel="Cristovision.co">
+    <title lang="es">Jesús al vuelo</title>
+    <category lang="es">- Tierra Santa</category>
+  </programme>
+  <programme start="20261208150000 -0500" stop="20261208153000 -0500" channel="Cristovision.co">
     <title lang="es">Coronilla</title>
     <desc lang="es">Momento de oración y adoración al Santísimo a través del canto y la alabanza al señor de la Misericordia.</desc>
     <category lang="es">Religioso</category>
   </programme>
-  <programme start="20261208154000 -0500" stop="20261208160000 -0500" channel="Cristovision.co">
-    <title lang="es">Pauta comercial</title>
-    <desc lang="es">Un espacio que ofrece información sobre productos y servicios disponibles para su adquisición.</desc>
-    <category lang="es">Publicidad</category>
+  <programme start="20261208153000 -0500" stop="20261208160000 -0500" channel="Cristovision.co">
+    <title lang="es">Entre amigos</title>
+    <desc lang="es">Magazín donde se abordan diferentes temas de interés, actualidad y formación en la fe, con diferentes enfoques por día, lunes de pareja, martes de Familia, miércoles de jóvenes y niños, jueves de Iglesia y viernes culturales.</desc>
+    <category lang="es">Magazine</category>
   </programme>
   <programme start="20261208160000 -0500" stop="20261208170000 -0500" channel="Cristovision.co">
-    <title lang="es">A confirmar</title>
-    <desc lang="es">Programación a confirmar.</desc>
-    <category lang="es">Variedades</category>
+    <title lang="es">Predicaciones Cristovisión</title>
+    <desc lang="es">Diferentes sacerdotes, frailes, hermanas, misioneros y laicos lideran este espacio dedicado a la oración, meditación y contemplación de la Palabra de Cristo. El público podrá disfrutar de un momento para reencontrarse con Dios.</desc>
+    <category lang="es">- Aprendamos a orar con María...</category>
   </programme>
   <programme start="20261208170000 -0500" stop="20261208174000 -0500" channel="Cristovision.co">
     <title lang="es">Santo Rosario</title>
@@ -23907,9 +23656,8 @@
     <category lang="es">Religioso</category>
   </programme>
   <programme start="20261208174000 -0500" stop="20261208180000 -0500" channel="Cristovision.co">
-    <title lang="es">Pauta comercial</title>
-    <desc lang="es">Un espacio que ofrece información sobre productos y servicios disponibles para su adquisición.</desc>
-    <category lang="es">Publicidad</category>
+    <title lang="es">Jesús al vuelo</title>
+    <category lang="es">- Alumbrados Boyacá</category>
   </programme>
   <programme start="20261208180000 -0500" stop="20261208181500 -0500" channel="Cristovision.co">
     <title lang="es">Liturgia de las horas - Vísperas</title>
@@ -23917,36 +23665,38 @@
     <category lang="es">Religioso</category>
   </programme>
   <programme start="20261208181500 -0500" stop="20261208184000 -0500" channel="Cristovision.co">
-    <title lang="es">Noticiero Cristovisión</title>
-    <desc lang="es">Espacio en el que encontrará noticias de optimismo y esperanza, crónicas e historias de la gente y toda la información sobre el Santo Papa y la Iglesia Católica en Colombia y el mundo.</desc>
-    <category lang="es">Noticiero</category>
+    <title lang="es">Concierto Cristovisión</title>
+    <desc lang="es">Transmisión del Concierto Cristovisión.</desc>
+    <category lang="es">Concierto</category>
   </programme>
   <programme start="20261208184000 -0500" stop="20261208190000 -0500" channel="Cristovision.co">
-    <title lang="es">Pauta comercial</title>
-    <desc lang="es">Un espacio que ofrece información sobre productos y servicios disponibles para su adquisición.</desc>
-    <category lang="es">Publicidad</category>
-  </programme>
-  <programme start="20261208190000 -0500" stop="20261208194000 -0500" channel="Cristovision.co">
-    <title lang="es">Sagrada eucaristía</title>
-    <desc lang="es">Espacio de oración en el que se recibe la palabra de Dios con el fin de estar preparados para acoger el cuerpo y sangre de Jesús, y vivir plenamente la reconciliación.</desc>
+    <title lang="es">Novena a La Virgen de Guadalupe</title>
+    <desc lang="es">Reunídos en un momento de fe.</desc>
     <category lang="es">Religioso</category>
   </programme>
-  <programme start="20261208194000 -0500" stop="20261208200000 -0500" channel="Cristovision.co">
-    <title lang="es">Noticiero Tierra Santa</title>
-    <desc lang="es">Noticias de interés católico desde Medio Oriente, destaca los acontecimientos más importantes para los católicos del mundo.</desc>
-    <category lang="es">Noticiero</category>
+  <programme start="20261208190000 -0500" stop="20261208200000 -0500" channel="Cristovision.co">
+    <title lang="es">Sagrada Eucaristía en la Solemnidad de la Inmaculada Concepción Bienaventura Virgen María</title>
+    <category lang="es">Religioso</category>
   </programme>
-  <programme start="20261208200000 -0500" stop="20261208210000 -0500" channel="Cristovision.co">
+  <programme start="20261208200000 -0500" stop="20261208203000 -0500" channel="Cristovision.co">
+    <title lang="es">Novena a La Virgen de Guadalupe</title>
+    <desc lang="es">Reunídos en un momento de fe.</desc>
+    <category lang="es">Religioso</category>
+  </programme>
+  <programme start="20261208203000 -0500" stop="20261208213000 -0500" channel="Cristovision.co">
     <title lang="es">La nocturna - Gózate la fe</title>
     <desc lang="es">Un espacio de oración y reflexión espirital a través de la interpretación de la Palabra de Cristo. A través del programa, el público podrá reencontrarse con la calidez de Dios y de sus Sagradas Enseñanzas.</desc>
     <category lang="es">Religioso</category>
   </programme>
-  <programme start="20261208210000 -0500" stop="20261208220000 -0500" channel="Cristovision.co">
-    <title lang="es">Al taller</title>
-    <desc lang="es">Taller de formación en temas referentes a la iglesia que contribuye a nuestras vidas y a nuestra fe, con un lenguaje sencillo que permita el fácil entendimiento de estos temas.</desc>
+  <programme start="20261208213000 -0500" stop="20261208220000 -0500" channel="Cristovision.co">
+    <title lang="es">Jesús al vuelo</title>
+    <category lang="es">- Tierra Santa</category>
+  </programme>
+  <programme start="20261208220000 -0500" stop="20261208221000 -0500" channel="Cristovision.co">
+    <title lang="es">Novena a la Inmaculada Concepción de la Virgen María</title>
     <category lang="es">Religioso</category>
   </programme>
-  <programme start="20261208220000 -0500" stop="20261208224000 -0500" channel="Cristovision.co">
+  <programme start="20261208221000 -0500" stop="20261208224000 -0500" channel="Cristovision.co">
     <title lang="es">Taller de oración</title>
     <desc lang="es">A través del evangelio se busca que las personas aprendan diferentes maneras de orar y meditar para su encuentro con el Señor.</desc>
     <category lang="es">Religioso</category>
@@ -23956,15 +23706,10 @@
     <desc lang="es">Un espacio de contenido religioso para reflexionar y conectar con la fe y la espiritualidad.</desc>
     <category lang="es">Religioso</category>
   </programme>
-  <programme start="20261208230000 -0500" stop="20261208233000 -0500" channel="Cristovision.co">
-    <title lang="es">Reflexiones CTV</title>
-    <desc lang="es">Emisión que pretende introducirnos como discípulos de Jesucristo en un clima de discernimiento a la luz del Espíritu Santo, que nos brinda la vida en abundancia, con mensajes inspiradores que llegan al alma.</desc>
-    <category lang="es">Religioso</category>
-  </programme>
-  <programme start="20261208233000 -0500" stop="20261209000000 -0500" channel="Cristovision.co">
-    <title lang="es">Noticiero Cristovisión</title>
-    <desc lang="es">Espacio en el que encontrará noticias de optimismo y esperanza, crónicas e historias de la gente y toda la información sobre el Santo Papa y la Iglesia Católica en Colombia y el mundo.</desc>
-    <category lang="es">Noticiero</category>
+  <programme start="20261208230000 -0500" stop="20261209000000 -0500" channel="Cristovision.co">
+    <title lang="es">Predicaciones Cristovisión</title>
+    <desc lang="es">Diferentes sacerdotes, frailes, hermanas, misioneros y laicos lideran este espacio dedicado a la oración, meditación y contemplación de la Palabra de Cristo. El público podrá disfrutar de un momento para reencontrarse con Dios.</desc>
+    <category lang="es">- Preparada para el espiritu</category>
   </programme>
   <programme start="20261209000000 -0500" stop="20261209010000 -0500" channel="Cristovision.co">
     <title lang="es">Llena tu día de Dios</title>
@@ -24806,9 +24551,6 @@
     <desc lang="es">Justine y sus idealistas compañeros activistas de Nueva York viajan a la selva en Perú para impedir la destrucción de una parte de la jungla que perturbe la vida de una tribu indígena local, pero descubrirán que la tribu es caníbal.</desc>
     <category lang="es">The Green InfernoTerror / 2013 / 5.4</category>
   </programme>
-  <programme start="20261208042600 -0500" stop="20261208051300 -0500" channel="Discovery.co">
-    <title lang="es">Tempting Fortune</title>
-  </programme>
   <programme start="20261208051300 -0500" stop="20261208060000 -0500" channel="Discovery.co">
     <title lang="es">Mi historia de supervivencia</title>
   </programme>
@@ -25030,11 +24772,6 @@
   </programme>
   <programme start="20261210184000 -0500" stop="20261210201400 -0500" channel="Discovery.co">
     <title lang="es">Supervivencia al desnudo</title>
-  </programme>
-  <programme start="20261208042000 -0500" stop="20261208051300 -0500" channel="DiscoveryChannel.co">
-    <title lang="es">Tentados por la fortuna</title>
-    <desc lang="es">Las emociones se intensifican al enfrentarse a una videollamada a casa. Un spa de lujo en medio de la selva resulta difícil de resistir. Y se enfrentan a la tentación más lujosa hasta el momento: una noche en un superyate multimillonario.</desc>
-    <category lang="es">Temporada 2 Episodio 7</category>
   </programme>
   <programme start="20261208051300 -0500" stop="20261208060000 -0500" channel="DiscoveryChannel.co">
     <title lang="es">Mi historia de supervivencia</title>
@@ -25571,9 +25308,6 @@
     <desc lang="es">Tres personas se aferran a una nevera durante días en el mar, una mujer es secuestrada en Florida, y un hombre queda inconsciente tras una caída en la montaña.</desc>
     <category lang="es">Episodio 11 - Pescadores perdidos en el mar</category>
   </programme>
-  <programme start="20261208040500 -0500" stop="20261208045000 -0500" channel="DiscoveryHome&amp;Health.co">
-    <title lang="es">Historia Clinica</title>
-  </programme>
   <programme start="20261208045000 -0500" stop="20261208053500 -0500" channel="DiscoveryHome&amp;Health.co">
     <title lang="es">Especialistas en tumores</title>
   </programme>
@@ -25780,16 +25514,6 @@
   </programme>
   <programme start="20261210184500 -0500" stop="20261210193000 -0500" channel="DiscoveryHome&amp;Health.co">
     <title lang="es">Efecto Brulée</title>
-  </programme>
-  <programme start="20261208041800 -0500" stop="20261208044200 -0500" channel="DiscoveryKids.co">
-    <title lang="es">¡Agente Binky al rescate!</title>
-    <desc lang="es">Gordon y Binky deben aprender a trabajar juntos después de quedarse atascados durante una misión. Chuck, el pato hace equipo con Pío para llevarse la piscina inflable del humano pequeño.</desc>
-    <category lang="es">Temporada 2 Episodio 8 - Misión pegajosa / Chuck, el pato</category>
-  </programme>
-  <programme start="20261208044200 -0500" stop="20261208050800 -0500" channel="DiscoveryKids.co">
-    <title lang="es">Mini Beat Power Rockers</title>
-    <desc lang="es">Es San Valentín y Dolores tiene un regalo especial para Jay. El sombrero de Carlos desaparece, creando caos en la ciudad. Los Power Rockers llaman a Baby Espía para que los ayude a encontrar al sombrero de vuelta.</desc>
-    <category lang="es">Episodio 11 - Serenata / El sombrero de Carlos</category>
   </programme>
   <programme start="20261208050800 -0500" stop="20261208053400 -0500" channel="DiscoveryKids.co">
     <title lang="es">Mini Beat Power Rockers</title>
@@ -27556,9 +27280,6 @@
     <desc lang="es">Peppa y su familia van de picnic para el almuerzo. / Es día de deportes en la guardería de Peppa. / Es el cumpleaños de George y sus padres planearon un día especial.</desc>
     <category lang="es">Episodio 4 - El paseo de Tedy / El día del deporte/ El cumpleaños de George / El dentista / La pelota que rebota</category>
   </programme>
-  <programme start="20261208042400 -0500" stop="20261208051200 -0500" channel="DiscoveryScience.co">
-    <title lang="es">Ancient Unexplained Files</title>
-  </programme>
   <programme start="20261208051200 -0500" stop="20261208060000 -0500" channel="DiscoveryScience.co">
     <title lang="es">Momias al descubierto</title>
   </programme>
@@ -27810,11 +27531,6 @@
   </programme>
   <programme start="20261210233600 -0500" stop="20261211002400 -0500" channel="DiscoveryScience.co">
     <title lang="es">Productores de armas</title>
-  </programme>
-  <programme start="20261208035800 -0500" stop="20261208045200 -0500" channel="DiscoveryTurbo.co">
-    <title lang="es">Al estilo Kindig</title>
-    <desc lang="es">Dave debe encontrar y transformar un GTO de 1967 para un cliente secreto de Sudáfrica. Dave recupera una de sus primeras creaciones, un Karman Ghia, pero no sabe qué hará con él.</desc>
-    <category lang="es">Temporada 4 Episodio 15 - El cliente secreto</category>
   </programme>
   <programme start="20261208045200 -0500" stop="20261208053700 -0500" channel="DiscoveryTurbo.co">
     <title lang="es">Al estilo Kindig</title>
@@ -28456,9 +28172,6 @@
     <desc lang="es">Doug y Brad transforman una Toyota Tacoma en una camioneta de carreras increíble, que con unos pocos ajustes queda apta para carreras de carretera, rallycross y drifting. Los DeBerti desean recorrer con sus esposas el nuevo entorno.</desc>
     <category lang="es">Temporada 2 Episodio 4 - Amenaza triple</category>
   </programme>
-  <programme start="20261208042400 -0500" stop="20261208051200 -0500" channel="DiscoveryWorld.co">
-    <title lang="es">Casas rodantes increíbles</title>
-  </programme>
   <programme start="20261208051200 -0500" stop="20261208053600 -0500" channel="DiscoveryWorld.co">
     <title lang="es">Tocinolandia</title>
   </programme>
@@ -28854,21 +28567,6 @@
   </programme>
   <programme start="20261210184800 -0500" stop="20261210191200 -0500" channel="DiscoveryWorld.co">
     <title lang="es">Mi casa en la montaña</title>
-  </programme>
-  <programme start="20261208041000 -0500" stop="20261208043400 -0500" channel="DisneyChannel.co">
-    <title lang="es">Phineas y Ferb</title>
-    <desc lang="es">Doof obtiene energía de la gente que hace ejercicio mientras los niños pilotan una lancha que surfea sobre el concreto. / Candace y Jeremy graban un documental sobre Perry mientras los niños juegan una partida extrema de croquet.</desc>
-    <category lang="es">Temporada 5 Episodio 16 - Doofercise / Croquet Y-8</category>
-  </programme>
-  <programme start="20261208043400 -0500" stop="20261208050000 -0500" channel="DisneyChannel.co">
-    <title lang="es">Los hechiceros de Waverly Place</title>
-    <desc lang="es">Alex utiliza a un duende de bolsillo para pasar un examen de español. Pero sus hermanos descubren la travesura y envían a un duende que come chocolates para arruinarle su cita.</desc>
-    <category lang="es">Temporada 1 Episodio 3 - Casi me ahogaba en una fuente de chocolate</category>
-  </programme>
-  <programme start="20261208050000 -0500" stop="20261208052400 -0500" channel="DisneyChannel.co">
-    <title lang="es">Star vs. Las fuerzas del mal</title>
-    <desc lang="es">En la casa de los Díaz se celebra el fin del curso y el inicio del verano con todos los estudiantes de Eco Arroyo, pero Star y Marco se sienten avergonzados por lo ocurrido en el Día de la Canción de Star.</desc>
-    <category lang="es">Temporada 2 Episodio 22 - Flechada</category>
   </programme>
   <programme start="20261208052400 -0500" stop="20261208055000 -0500" channel="DisneyChannel.co">
     <title lang="es">Phineas y Ferb</title>
@@ -29909,21 +29607,6 @@
     <title lang="es">The Owl House - La Casa Búho</title>
     <desc lang="es">Luz se siente culpable de que Eda pierda sus poderes, por lo que zarpa en busca de una recompensa lucrativa para ayudar a la Casa del Búho.</desc>
     <category lang="es">Temporada 2 Episodio 1 - Mareas separadas</category>
-  </programme>
-  <programme start="20261208041000 -0500" stop="20261208043400 -0500" channel="DisneyJunior.co">
-    <title lang="es">Spidey y sus sorprendentes amigos</title>
-    <desc lang="es">Después de que Doc Ock hiere los sentimientos de CAL, el Equipo Spidey interviene para ayudar./ Gobby roba los poderes de Miles y Spidey y accidentalmente se los pone a Bootsie.</desc>
-    <category lang="es">Temporada 2 Episodio 18 - El nuevo villano de la ciudad / Gato araña</category>
-  </programme>
-  <programme start="20261208043400 -0500" stop="20261208045900 -0500" channel="DisneyJunior.co">
-    <title lang="es">Iron Man y sus increíbles amigos</title>
-    <desc lang="es">Cuando Ultron roba todos los regalos, los Amigos de Hierro deben salvar la Navidad. / Aña y Tony se dirigen al Festival de Invierno, pero el Hombre Absorbente congela todo el evento.</desc>
-    <category lang="es">Temporada 1 Episodio 7 - Navidad entre amigos / Frío como el hielo</category>
-  </programme>
-  <programme start="20261208045900 -0500" stop="20261208052200 -0500" channel="DisneyJunior.co">
-    <title lang="es">Cachorros a la obra</title>
-    <desc lang="es">El olor de un plato que se mantiene demasiado tiempo dentro de la sede de Pupstruction es tan fuerte, que los cachorros de la construcción tienen que demoler y reconstruir el lugar.</desc>
-    <category lang="es">Temporada 1 Episodio 7 - Hogar. Apestoso hogar / El dilema del camión</category>
   </programme>
   <programme start="20261208052200 -0500" stop="20261208054500 -0500" channel="DisneyJunior.co">
     <title lang="es">Princesita Sofía</title>
@@ -31110,9 +30793,6 @@
     <desc lang="es">El Gran Goofini prueba un nuevo truco de magia usando el peluche favorito de Daisy./ Funny quiere una aventura para emprender un viaje por carretera a Zany Mulaney Land, el nuevo parque de diversiones.</desc>
     <category lang="es">Temporada 1 Episodio 23 - La mansión mágica / El viaje de Funny</category>
   </programme>
-  <programme start="20261208040000 -0500" stop="20261208050000 -0500" channel="DSports.co">
-    <title lang="es">DSPORTS Noticias Nite</title>
-  </programme>
   <programme start="20261208050000 -0500" stop="20261208055500 -0500" channel="DSports.co">
     <title lang="es">DSPORTS Noticias Nite</title>
   </programme>
@@ -31881,12 +31561,6 @@
   <programme start="20261211183000 -0500" stop="20261211190000 -0500" channel="DSports+.co">
     <title lang="es">De ciclismo se habla así</title>
   </programme>
-  <programme start="20261208043000 -0500" stop="20261208050000 -0500" channel="DW(Espanol).co">
-    <title lang="es">Aquí estoy</title>
-  </programme>
-  <programme start="20261208050000 -0500" stop="20261208053000 -0500" channel="DW(Espanol).co">
-    <title lang="es">En forma</title>
-  </programme>
   <programme start="20261208053000 -0500" stop="20261208060000 -0500" channel="DW(Espanol).co">
     <title lang="es">RPM</title>
   </programme>
@@ -32379,9 +32053,6 @@
   <programme start="20261211183000 -0500" stop="20261211190000 -0500" channel="DW(Espanol).co">
     <title lang="es">Euromaxx - vida y cultura en Europa</title>
   </programme>
-  <programme start="20261208035000 -0500" stop="20261208045000 -0500" channel="E!.co">
-    <title lang="es">Episode 14</title>
-  </programme>
   <programme start="20261208045000 -0500" stop="20261208054000 -0500" channel="E!.co">
     <title lang="es">De la consecuencia de la guerra y las ganas de vivir</title>
   </programme>
@@ -32678,16 +32349,6 @@
   </programme>
   <programme start="20261211185000 -0500" stop="20261211194000 -0500" channel="E!.co">
     <title lang="es">Poni arriba</title>
-  </programme>
-  <programme start="20261208043000 -0500" stop="20261208050000 -0500" channel="ElGourmet.co">
-    <title lang="es">Productos artesanos</title>
-    <desc lang="es">Conoceremos la producción de carne artesanal. Éste lleva un proceso de desarrollo natural del animal, que crece rodeado de pastizales y manantiales. También, conocemos el proceso de elaboración de mermelada de piña y nopal con chía.</desc>
-    <category lang="es">Temporada 1 Episodio 3 - Carnes de crianza artesanal - Mermeladas de pina, nopal</category>
-  </programme>
-  <programme start="20261208050000 -0500" stop="20261208053000 -0500" channel="ElGourmet.co">
-    <title lang="es">La panadería dulce de Juan Manuel</title>
-    <desc lang="es">Porque no hay panadería sin levadura y no hay dulce sin azúcar, en esta ocasión Juan Manuel Herrera nos enseña a preparar la más deliciosa variedad de mini facturas junto con unas clásicas lenguas de gato.</desc>
-    <category lang="es">Temporada 1 Episodio 5 - Variedad de mini facturas - Lenguas de gato</category>
   </programme>
   <programme start="20261208053000 -0500" stop="20261208060000 -0500" channel="ElGourmet.co">
     <title lang="es">Los favoritos de Paulina Abascal</title>
@@ -34043,16 +33704,6 @@
     <title lang="es">Rollos de Fili</title>
     <desc lang="es">Esta crónica documental ha hecho. a través de los años, un extenso recorrido por los lugares más emblemáticos de Colombia, mostrando su riqueza cultural y natural.</desc>
     <category lang="es">Documental</category>
-  </programme>
-  <programme start="20261208040000 -0500" stop="20261208050000 -0500" channel="Enlace.co">
-    <title lang="es">Vida nueva para el mundo</title>
-    <desc lang="es">Disfruta de este espacio junto a Armando Alducín, teólogo cristiano, que se distingue por manejar la controversia, el misterio, la profecía, el milenio y lo inminente de la segunda venida de Cristo.</desc>
-    <category lang="es">Religioso</category>
-  </programme>
-  <programme start="20261208050000 -0500" stop="20261208053000 -0500" channel="Enlace.co">
-    <title lang="es">Disfrutando la vida diaria</title>
-    <desc lang="es">Más de dos tercios del mundo tienen acceso a las enseñanzas bíblicas prácticas y poderosas de Joyce Meyer. Se trata de tocar corazones y cambiar vidas de todas las maneras posibles.</desc>
-    <category lang="es">Religioso</category>
   </programme>
   <programme start="20261208053000 -0500" stop="20261208060000 -0500" channel="Enlace.co">
     <title lang="es">Vida real</title>
@@ -35519,12 +35170,6 @@
     <desc lang="es">Burns echa de menos a su osito de la infancia, Bobo. Después de que el oso recorra un largo camino, llega a manos de Maggie y Homero pretende sacar tajada.</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c839c0fbbe11d2f105e0a95f44ad1902?w=400" />
-  </programme>
-  <programme start="20261208035957 -0500" stop="20261208052413 -0500" channel="entclassic.cl">
-    <title lang="es">Lilo y Stitch</title>
-    <desc lang="es">Una chica joven y sin padres adopta un «perro» de la perrera local, sin saber que supuestamente es un peligroso experimento científico que se ha refugiado en la Tierra y que ahora se esconde de su creador y de quienes lo ven como una amenaza.</desc>
-    <category lang="es">Animación</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7ad89b354667836b068b2ae7904a0266?w=400" />
   </programme>
   <programme start="20261208052413 -0500" stop="20261208070143 -0500" channel="entclassic.cl">
     <title lang="es">Todopoderoso</title>
@@ -37128,12 +36773,6 @@
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f5780c199d6ef20136528e6ae42616f7?w=400" />
   </programme>
-  <programme start="20261208024625 -0500" stop="20261208045254 -0500" channel="entdrama.cl">
-    <title lang="es">A él no le gustas tanto</title>
-    <desc lang="es">Ambientada en Baltimore. Historias cruzadas sobre el amor y el comportamiento humano: una mujer se siente confusa en una sociedad más obsesionada por la tecnología que por el contacto humano, otra mujer se ve atrapada en un rutinario matrimonio, un hombre intenta conquistar a...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f0d33083fff8712d2e51767dc523c6db?w=400" />
-  </programme>
   <programme start="20261208045254 -0500" stop="20261208065550 -0500" channel="entdrama.cl">
     <title lang="es">Rocky</title>
     <desc lang="es">Cuando el campeón mundial de boxeo de peso pesado, Apollo Creed quiere darle a un luchador desconocido una oportunidad por el título como un truco publicitario, sus manejadores eligen a Rocky Balboa, un coleccionista sin educación para un prestamista de Filadelfia. Rocky se un...</desc>
@@ -38190,13 +37829,7 @@
     <category lang="es">Acción</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/0773e74d0b0a99161383daf8bbdb139c?w=400" />
   </programme>
-  <programme start="20261208033032 -0500" stop="20261208050817 -0500" channel="entfamily.cl">
-    <title lang="es">Los tipos malos 2</title>
-    <desc lang="es">Un genial equipo de animales que no respetan la ley, los ahora muy reformados Tipos Malos, se esfuerzan (mucho, muchísimo) en ser buenos, pero se ven envueltos involuntariamente en un golpe de envergadura mundial planeado por un inesperado grupo de criminales: las Tipas Malas.</desc>
-    <category lang="es">Familia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/53e64dc703936d29b4779fcbac1e72a9?w=400" />
-  </programme>
-  <programme start="20261208050817 -0500" stop="20261208070042 -0500" channel="entfamily.cl">
+  <programme start="20261208050732 -0500" stop="20261208070042 -0500" channel="entfamily.cl">
     <title lang="es">Los increíbles 2</title>
     <desc lang="es">La familia de Los Increíbles emprende una nueva misión que implica un cambio en los roles familiares: Bob Parr (Mr. Increíble) debe administrar la casa mientras su esposa Helen (Elastigirl) sale a salvar el mundo.</desc>
     <category lang="es">Acción</category>
@@ -39607,12 +39240,6 @@
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2384dd75a248bdbb030f310ed5d82117?w=400" />
   </programme>
-  <programme start="20261208035950 -0500" stop="20261208052842 -0500" channel="entmovies.cl">
-    <title lang="es">Madagascar 3: Los Fugitivos</title>
-    <desc lang="es">Alex el león, Marty la cebra, Melman la jirafa y Gloria la hipopótamo están decididos a regresar como sea al Zoológico de Central Park en Nueva York. Tras abandonar África, toman un desvío y emergen, literalmente, en Europa, persiguiendo a los pingüinos y chimpancés que se las...</desc>
-    <category lang="es">Animación</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7c42e9ae9afae67adc81f7a80b52f471?w=400" />
-  </programme>
   <programme start="20261208052842 -0500" stop="20261208072649 -0500" channel="entmovies.cl">
     <title lang="es">En Busca de la Felicidad</title>
     <desc lang="es">Chris Gardner es un vendedor brillante y con talento, pero su empleo no le permite cubrir sus necesidades más básicas. Tanto es así que acaban echándolo, junto a su hijo de cinco años, de su departamento en San Francisco y no tienen ningún lugar al que ir. Cuando Gardner consi...</desc>
@@ -40117,9 +39744,6 @@
     <category lang="es">Ciencia ficción</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/716561cd486885c947464d7f96539b9c?w=400" />
   </programme>
-  <programme start="20261208040000 -0500" stop="20261208050000 -0500" channel="ESPN.co">
-    <title lang="es">SportsCenter</title>
-  </programme>
   <programme start="20261208050000 -0500" stop="20261208060000 -0500" channel="ESPN.co">
     <title lang="es">SportsCenter</title>
   </programme>
@@ -40320,9 +39944,6 @@
   </programme>
   <programme start="20261211170000 -0500" stop="20261211190000 -0500" channel="ESPN.co">
     <title lang="es">ESPN F360</title>
-  </programme>
-  <programme start="20261208040000 -0500" stop="20261208050000 -0500" channel="ESPN2.co">
-    <title lang="es">UEFA Europa &amp; Conference League Magazine</title>
   </programme>
   <programme start="20261208050000 -0500" stop="20261208060000 -0500" channel="ESPN2.co">
     <title lang="es">Bundesliga Highlights Show</title>
@@ -40935,6 +40556,9 @@
   </programme>
   <programme start="20261211233000 -0500" stop="20261212000000 -0500" channel="ESPN4.co">
     <title lang="es">Acción de la NBA</title>
+  </programme>
+  <programme start="20261212000000 -0500" stop="20261212020000 -0500" channel="ESPN4.co">
+    <title lang="es">Elche vs. Sevilla</title>
   </programme>
   <programme start="20261208040000 -0500" stop="20261208060000 -0500" channel="ESPN5.co">
     <title lang="es">Venezia vs. Sassuolo</title>
@@ -41656,9 +41280,6 @@
   <programme start="20261211180000 -0500" stop="20261211200000 -0500" channel="ESPNPremium.cl">
     <title lang="es">Fútbol EFL Championship</title>
   </programme>
-  <programme start="20261208040000 -0500" stop="20261208053000 -0500" channel="Eurochannel.co">
-    <title lang="es">La Suegra</title>
-  </programme>
   <programme start="20261208053000 -0500" stop="20261208070500 -0500" channel="Eurochannel.co">
     <title lang="es">El Giro Equivocado</title>
   </programme>
@@ -41785,16 +41406,6 @@
   </programme>
   <programme start="20261210225500 -0500" stop="20261211004000 -0500" channel="Eurochannel.co">
     <title lang="es">Enterrados</title>
-  </programme>
-  <programme start="20261208040000 -0500" stop="20261208050000 -0500" channel="EWTN.co">
-    <title lang="es">Tertulias de fe</title>
-    <desc lang="es">Zeira Becerra es una líder comunitaria, activista provida y comunicadora de origen colombiano, reconocida principalmente por ser la fundadora y directora de la organización sin fines de lucro Life in Mercy (Fundación Vida en Misericordia).</desc>
-    <category lang="es">- Zeira Becerra</category>
-  </programme>
-  <programme start="20261208050000 -0500" stop="20261208053000 -0500" channel="EWTN.co">
-    <title lang="es">Familia, fe y finanzas</title>
-    <desc lang="es">Continuamos nuestra conversación con Gerardo Gautier sobre el presupuesto quien nos da puntos prácticos para su elaboración.</desc>
-    <category lang="es">Temporada 1 - Justicia, prudencia y confianza en Dios</category>
   </programme>
   <programme start="20261208053000 -0500" stop="20261208060000 -0500" channel="EWTN.co">
     <title lang="es">Imitar a María</title>
@@ -42711,9 +42322,6 @@
   <programme start="20261210235500 -0500" stop="20261211015500 -0500" channel="film&amp;arts.co">
     <title lang="es">Pasa cada página</title>
   </programme>
-  <programme start="20261208042100 -0500" stop="20261208050400 -0500" channel="FoodNetwork.co">
-    <title lang="es">Hora de los champiñones</title>
-  </programme>
   <programme start="20261208050400 -0500" stop="20261208054900 -0500" channel="FoodNetwork.co">
     <title lang="es">Fuegos artificiales con sabor a chocolate</title>
   </programme>
@@ -43139,9 +42747,6 @@
   </programme>
   <programme start="20261211184700 -0500" stop="20261211190900 -0500" channel="FoodNetwork.co">
     <title lang="es">Desafío italiano</title>
-  </programme>
-  <programme start="20261208040000 -0500" stop="20261208050000 -0500" channel="FOXNewsInternacional.co">
-    <title lang="es">Fox News @ Night</title>
   </programme>
   <programme start="20261208050000 -0500" stop="20261208060000 -0500" channel="FOXNewsInternacional.co">
     <title lang="es">FOX &amp; Friends First</title>
@@ -43611,11 +43216,6 @@
     <title lang="es">A confirmar</title>
     <desc lang="es">Los Cardinals intentan superar la devastadora pérdida de Tyrann Mathieu mientras dos de los mejores de la NFC, los Green Bay Packers y los Seattle Seahawks, visitan Arizona.</desc>
     <category lang="es">A confirmar</category>
-  </programme>
-  <programme start="20261208041200 -0500" stop="20261208050000 -0500" channel="FX.co">
-    <title lang="es">The Amazing Race</title>
-    <desc lang="es">Desde Zimbabue a París, los equipos deben aventurarse al puentismo desde las Cataratas Victoria, volar en un biplano, rapear con el legendario Passi y cocinar un plato de mariscos para un famoso restaurante francés.</desc>
-    <category lang="es">Temporada 27 Episodio 6 - Mi lengua ni siquiera se tuerce así</category>
   </programme>
   <programme start="20261208050000 -0500" stop="20261208054300 -0500" channel="FX.co">
     <title lang="es">The Amazing Race</title>
@@ -44096,9 +43696,6 @@
     <title lang="es">Despedida de soltera</title>
     <desc lang="es">En la noche de bodas de una vieja compañera del colegio, 3 damas de honor irresponsables se reúnen para una despedida de soltera. Sin embargo, sin quererlo, arruinarán el vestido de novia y deberán arreglarlo lo antes posible.</desc>
     <category lang="es">BacheloretteComedia / 2012 / 5.3</category>
-  </programme>
-  <programme start="20261208031800 -0500" stop="20261208050000 -0500" channel="GoldenEdge.co">
-    <title lang="es">Mi hijo y yo</title>
   </programme>
   <programme start="20261208050000 -0500" stop="20261208063500 -0500" channel="GoldenEdge.co">
     <title lang="es">Pandemia: La guerra final</title>
@@ -44865,9 +44462,6 @@
     <desc lang="es">Harry inicia el sexto curso en Hogwarts en medio de terribles acontecimientos que asolan Inglaterra. Elegido capitán del equipo de Quidditch, los exámenes y las chicas ocupan todo su tiempo. Sin embargo, la tranquilidad le durará poco.</desc>
     <category lang="es">Harry Potter and the Half-Blood PrinceAventura / 2009 / 8.1</category>
   </programme>
-  <programme start="20261208024300 -0500" stop="20261208043900 -0500" channel="HBO2.co">
-    <title lang="es">Masacre en la cárcel 13</title>
-  </programme>
   <programme start="20261208043900 -0500" stop="20261208070000 -0500" channel="HBO2.co">
     <title lang="es">Corazones de Hierro (Fury)</title>
     <desc lang="es">Un sargento de combate comanda un tanque con cinco de sus mejores hombres para infiltrarse en el corazón de la Alemania Nazi.</desc>
@@ -45223,11 +44817,6 @@
     <desc lang="es">Armado con tan solo una palabra, Tenet, un agente de la CIA sin nombre deberá pelear por la supervivencia del mundo entero en una misión que le lleva a viajar a través del oscuro mundo del espionaje internacional.</desc>
     <category lang="es">Acción / 2020 / 7.4</category>
   </programme>
-  <programme start="20261208024200 -0500" stop="20261208043700 -0500" channel="HBO2.mx">
-    <title lang="es">Masacre en la cárcel 13</title>
-    <desc lang="es">A punto de ser clausurada, la comisaría del Distrito 13 recibe un autobús con prisioneros, entre los que se encuentra un jefe de la mafia, cuyos compañeros están dispuestos a todo para liberarlo.</desc>
-    <category lang="es">Assault on Precinct 13Acción / 2005 / 6.3</category>
-  </programme>
   <programme start="20261208043700 -0500" stop="20261208070000 -0500" channel="HBO2.mx">
     <title lang="es">Corazones de hierro</title>
     <desc lang="es">La historia transcurre en 1945, cuando el régimen nazi se derrumba y el sargento Wardaddy comanda un grupo de cinco soldados que se encuentran en un tanque americano que debe hacer frente a un batallón alemán.</desc>
@@ -45467,11 +45056,6 @@
     <title lang="es">Spider-Man: Un nuevo día</title>
     <desc lang="es">Tras el Día del Juicio Final, Peter Parker intenta centrarse en la universidad y abandonar a Spider-Man. Cuando una nueva amenaza pone en peligro a sus amigos, debe romper su promesa y volver al traje.</desc>
     <category lang="es">Spider-Man: Brand New DayAcción / 2026 / 8.0</category>
-  </programme>
-  <programme start="20261208031300 -0500" stop="20261208050300 -0500" channel="HBOFamily.co">
-    <title lang="es">Sing, ¡ven y canta!</title>
-    <desc lang="es">Buster Moon es un koala que está al frente del que alguna vez fuera uno de los teatros más importantes de la ciudad. Él busca revivir la gloria del recinto a través del más grande concurso de canto del mundo.</desc>
-    <category lang="es">SingAnimación / 2016 / 7.1</category>
   </programme>
   <programme start="20261208050300 -0500" stop="20261208070000 -0500" channel="HBOFamily.co">
     <title lang="es">El hermano de Santa</title>
@@ -45737,11 +45321,6 @@
     <title lang="es">Volver al futuro</title>
     <desc lang="es">Emmet Brown crea una máquina del tiempo y el joven Marty McFly la prueba para viajar al pasado. Pero accidentalmente conoce a sus padres cuando eran jóvenes y cambia el curso del futuro. Ahora deberá arreglar todo antes que sea tarde.</desc>
     <category lang="es">Back to the FutureAventura / 1985 / 8.5</category>
-  </programme>
-  <programme start="20261208040000 -0500" stop="20261208045100 -0500" channel="HBOMundi.co">
-    <title lang="es">7 días en el Infierno</title>
-    <desc lang="es">Falso documental que relata la final del campeonato de Wimbledon de 2001, donde se enfrentaron dos mortales rivales: la controversial superestrella Aaron Williams y la promesa inglesa Charles Poole.</desc>
-    <category lang="es">7 Days in HellComedia / 2015</category>
   </programme>
   <programme start="20261208045100 -0500" stop="20261208064500 -0500" channel="HBOMundi.co">
     <title lang="es">Rebelde entre el centeno</title>
@@ -47114,12 +46693,6 @@
   <programme start="20261210233300 -0500" stop="20261211014600 -0500" channel="HBOXtreme(Panamericano).co">
     <title lang="es">El contador</title>
   </programme>
-  <programme start="20261208042100 -0500" stop="20261208044400 -0500" channel="HGTV.co">
-    <title lang="es">Apartamentos lujosos en Nueva York</title>
-  </programme>
-  <programme start="20261208044400 -0500" stop="20261208050400 -0500" channel="HGTV.co">
-    <title lang="es">Una yurta modular</title>
-  </programme>
   <programme start="20261208050400 -0500" stop="20261208054900 -0500" channel="HGTV.co">
     <title lang="es">Creando recuerdos en el lago Smith</title>
   </programme>
@@ -47578,11 +47151,6 @@
   </programme>
   <programme start="20261211182400 -0500" stop="20261211190900 -0500" channel="HGTV.co">
     <title lang="es">La que fue construida en 1666</title>
-  </programme>
-  <programme start="20261208042500 -0500" stop="20261208051000 -0500" channel="History.co">
-    <title lang="es">Lo mejor de El precio de la historia</title>
-    <desc lang="es">A la casa de empeño llegan algunos artículos verdaderamente extraños, aunque muy interesantes. Rick se ve absolutamente cautivado por una momia del Antiguo Egipto.</desc>
-    <category lang="es">Temporada 24 Episodio 83 - Extraño y extravagante</category>
   </programme>
   <programme start="20261208051000 -0500" stop="20261208060000 -0500" channel="History.co">
     <title lang="es">El precio de la historia</title>
@@ -48103,16 +47671,6 @@
     <title lang="es">Tupamaros, la fuga</title>
     <desc lang="es">Narra el plan y el escape de la cárcel de Punta Carretas en Montevideo del grupo de líderes del Movimiento para la Liberación Nacional Tupamaros uruguayo, y habla del nacimiento de la Unión de Trabajadores Azucareros de Artigas.</desc>
     <category lang="es">Documental</category>
-  </programme>
-  <programme start="20261208041000 -0500" stop="20261208050000 -0500" channel="History2.co">
-    <title lang="es">Construyendo un imperio</title>
-    <desc lang="es">La civilización occidental ha sido influenciada por muchas culturas, pero su nacimiento tuvo lugar en la antigua Grecia, que ha aportado a la humanidad ideas geniales que enriquecieron las artes de la arquitectura y la construcción.</desc>
-    <category lang="es">Temporada 1 Episodio 3 - Grecia</category>
-  </programme>
-  <programme start="20261208050000 -0500" stop="20261208053000 -0500" channel="History2.co">
-    <title lang="es">Boys Toys</title>
-    <desc lang="es">Te mostramos: una cámara a manos libre, una innovadora motocicleta eléctrica, un increíble vehículo acuático. Además, una maravilla futurista que utilíza luz infrarroja para brindar una experiencia visual 3D, que es inmersiva e impactante.</desc>
-    <category lang="es">Temporada 1 Episodio 1 - So Cal</category>
   </programme>
   <programme start="20261208053000 -0500" stop="20261208060000 -0500" channel="History2.co">
     <title lang="es">Boys Toys</title>
@@ -48653,11 +48211,6 @@
     <title lang="es">Milagros decodificados</title>
     <desc lang="es">Una hostia parece haber sangrado y revoluciona a la Ciudad de México.¿Habrá brotado sangre realmente de esta hostia consagrada? Luego, la aparición de una misteriosa imagen de la Virgen María en el campanario de una iglesia.</desc>
     <category lang="es">Temporada 1 Episodio 2 - La hostia sangrante</category>
-  </programme>
-  <programme start="20261208043000 -0500" stop="20261208050000 -0500" channel="HOLATV.co">
-    <title lang="es">Tendencias del siglo XXI</title>
-    <desc lang="es">Tendencias del Siglo XXI nos muestra los secretos de un saber que evoluciona a tono con los nuevos tiempos, en ocasiones incluso anticipándolos.</desc>
-    <category lang="es">Episodio 363</category>
   </programme>
   <programme start="20261208050000 -0500" stop="20261208060000 -0500" channel="HOLATV.co">
     <title lang="es">Íconos ¡HOLA! TV</title>
@@ -49373,11 +48926,6 @@
     <title lang="es">HTV</title>
     <desc lang="es">Desde su nacimiento en 1995 HTV ha sido la señal vanguardia, por excelencia, del estilo de vida "latino". Un vehículo de la cultura latina con los videoclips de ayer y hoy de los ritmos musicales más contagiosos de Latinoámerica.</desc>
     <category lang="es">Interés general</category>
-  </programme>
-  <programme start="20261208040300 -0500" stop="20261208051300 -0500" channel="InvestigationDiscovery.co">
-    <title lang="es">Lady Di: ¿tragedia o traición?</title>
-    <desc lang="es">Una mirada íntima a los primeros años de Diana, la princesa de Gales, desde su dolorosa infancia, su romance con el príncipe Carlos, hasta su repentina muerte que impacto al mundo.</desc>
-    <category lang="es">Temporada 1 Episodio 1</category>
   </programme>
   <programme start="20261208051300 -0500" stop="20261208060000 -0500" channel="InvestigationDiscovery.co">
     <title lang="es">Lady Di: ¿tragedia o traición?</title>
@@ -50482,11 +50030,6 @@
     <title lang="es">Mañanitas a Santa María de Guadalupe y misa solemne</title>
     <category lang="es">Religioso</category>
   </programme>
-  <programme start="20261208033000 -0500" stop="20261208050000 -0500" channel="Lifetime.co">
-    <title lang="es">El regalo de Navidad</title>
-    <desc lang="es">Megan quiere encontrar a la persona que cambió su vida a los diez años, cuando recibió un regalo anónimo en Navidad. Para ello escribe un reportaje sobre la búsqueda del "Santa secreto" de su infancia.</desc>
-    <category lang="es">The Christmas GiftRomántica / 2015 / 5.6</category>
-  </programme>
   <programme start="20261208050000 -0500" stop="20261208060000 -0500" channel="Lifetime.co">
     <title lang="es">Amor en Navidad</title>
     <desc lang="es">Las gemelas Maya y Ana Maria fueron separadas al nacer y entregadas a familias muy diferentes. Años después se reencuentran y acuerdan no decirle a sus padres adoptivos que se conocen.</desc>
@@ -50826,16 +50369,6 @@
     <title lang="es">Un cuento de Navidad country</title>
     <desc lang="es">El ícono musical Dolly Parton y el productor y cantante Brian McKnight protagonizan esta película sobre una joven de los Apalaches que desafía a su madre para convertirse en estrella de la música country.</desc>
     <category lang="es">A Country Christmas StoryDrama / 2013 / 6.3</category>
-  </programme>
-  <programme start="20261208043000 -0500" stop="20261208044000 -0500" channel="MTV.co">
-    <title lang="es">Ridiculousness</title>
-    <desc lang="es">Rob, Chanel y Steelo descubren lo que pasa cuando los padres se quedan SIN NIÑERA, intentan ayudar a algunos comensales que están CONFUSHI y presencian cosas locas que les hacen decir: "OBVIAMENTE, DUBAI".</desc>
-    <category lang="es">Temporada 29 Episodio 51 - Chanel y Sterling DCXX</category>
-  </programme>
-  <programme start="20261208044000 -0500" stop="20261208053000 -0500" channel="MTV.co">
-    <title lang="es">Geordie Shore</title>
-    <desc lang="es">Chantelle y Leah discuten por su charla con Ricci. Al día siguiente, Leah intenta otra vez. El grupo disfruta actividades y luego sale de fiesta en su última noche en Lisboa.</desc>
-    <category lang="es">Temporada 26 Episodio 9 - ¡Paz al fin!</category>
   </programme>
   <programme start="20261208053000 -0500" stop="20261208061500 -0500" channel="MTV.co">
     <title lang="es">La venganza de los ex VIP</title>
@@ -51617,9 +51150,6 @@
     <desc lang="es">Rob, Steelo y Lolo Wood intentan animar a algunas personas con la "depresión invernal", descubren qué sucede cuando uno se cae "de cara a cara" y arruinan un momento perfecto con algunos "Lo siento".</desc>
     <category lang="es">Temporada 42 Episodio 9 - Sterling y Lolo Wood LXXI</category>
   </programme>
-  <programme start="20261208033000 -0500" stop="20261208051000 -0500" channel="Multipremier.co">
-    <title lang="es">Adiós Buenos Aires</title>
-  </programme>
   <programme start="20261208051000 -0500" stop="20261208070000 -0500" channel="Multipremier.co">
     <title lang="es">Todos dicen que te amo</title>
   </programme>
@@ -51739,16 +51269,6 @@
   </programme>
   <programme start="20261210232500 -0500" stop="20261211010500 -0500" channel="Multipremier.co">
     <title lang="es">En Busca de Venganza</title>
-  </programme>
-  <programme start="20261208034800 -0500" stop="20261208043300 -0500" channel="NationalGeographic.co">
-    <title lang="es">Traficantes</title>
-    <desc lang="es">La Patrulla Fronteriza recorre la interestatal en busca de contrabandistas y detiene a un sospechoso que intenta escapar. La CBP confisca grandes cantidades de entrada y salida de marihuana.</desc>
-    <category lang="es">Temporada 8 Episodio 2 - Hierba va, hierba viene</category>
-  </programme>
-  <programme start="20261208043300 -0500" stop="20261208050000 -0500" channel="NationalGeographic.co">
-    <title lang="es">Hacia lo desconocido</title>
-    <desc lang="es">Un kayakista es asesinado por un cocodrilo cuando su equipo rema en un río en África.</desc>
-    <category lang="es">Temporada 1 Episodio 10 - Aguas mortales</category>
   </programme>
   <programme start="20261208050000 -0500" stop="20261208060000 -0500" channel="NationalGeographic.co">
     <title lang="es">Ciudades encontradas con Albert Lin</title>
@@ -52244,15 +51764,6 @@
     <title lang="es">Secreto en los océanos</title>
     <desc lang="es">Revelando las rutas de contrabando de drogas que generan miles de millones de cárteles cada año.</desc>
     <category lang="es">Temporada 5 Episodio 6 - Narcos</category>
-  </programme>
-  <programme start="20261208042000 -0500" stop="20261208044500 -0500" channel="Nick.co">
-    <title lang="es">Recortes dolorosos; Fuera de juego</title>
-  </programme>
-  <programme start="20261208044500 -0500" stop="20261208050000 -0500" channel="Nick.co">
-    <title lang="es">No te olvides de mí</title>
-  </programme>
-  <programme start="20261208050000 -0500" stop="20261208052500 -0500" channel="Nick.co">
-    <title lang="es">Limpieza don Cangrejo</title>
   </programme>
   <programme start="20261208052500 -0500" stop="20261208054500 -0500" channel="Nick.co">
     <title lang="es">Limpieza don Cangrejo</title>
@@ -52982,21 +52493,6 @@
   </programme>
   <programme start="20261211185000 -0500" stop="20261211190000 -0500" channel="Nick.co">
     <title lang="es">¡Salvad a Royal Woods!</title>
-  </programme>
-  <programme start="20261208042000 -0500" stop="20261208044000 -0500" channel="NickJr.co">
-    <title lang="es">Rubble y equipo</title>
-    <desc lang="es">Motor no se baña antes de la foto familiar. Rubble y los cachorros deben encontrar una solución para la construcción.</desc>
-    <category lang="es">Temporada 1 Episodio 3 - ¡El equipo construye una heladería! / ¡El equipo repara un chirrido!</category>
-  </programme>
-  <programme start="20261208044000 -0500" stop="20261208050500 -0500" channel="NickJr.co">
-    <title lang="es">Dora: ¡Di Hello a la aventura!</title>
-    <desc lang="es">Dora y Botas ayudan a Mami con una excavación arqueológica, cuando descubren una pequeña estatua antigua, que luego cobra vida.</desc>
-    <category lang="es">Temporada 4 Episodio 13 - La pirámide secreta</category>
-  </programme>
-  <programme start="20261208050500 -0500" stop="20261208052500 -0500" channel="NickJr.co">
-    <title lang="es">Las pistas de Blue y tú</title>
-    <desc lang="es">Último momento: ¡Josh y Blue están jugando a ser reporteros y trayendo noticias domésticas! Cuando derriban el castillo de arena de Pail, Josh juega a las pistas de Blue para obtener la primicia, hablar con expertos y descubrir qué pasó.</desc>
-    <category lang="es">Temporada 4 Episodio 24 - Noticias de último minuto con Blue</category>
   </programme>
   <programme start="20261208052500 -0500" stop="20261208055000 -0500" channel="NickJr.co">
     <title lang="es">Barbapapá</title>
@@ -54323,11 +53819,6 @@
     <desc lang="es">¡Barbalala es una gran compositora y la música es su vida! Sí, pero también debe aprender a hacer sus deberes personales. / Barbabright y Barbabeau han diseñado un enorme juguete de madera propulsado por un motor que utiliza bioaceite.</desc>
     <category lang="es">Temporada 2 Episodio 8 - Bbarbalalalalalalá / Biodesastre</category>
   </programme>
-  <programme start="20261208040000 -0500" stop="20261208050000 -0500" channel="NTN24.co">
-    <title lang="es">El informativo USA</title>
-    <desc lang="es">Un espacio enfocado en la actualidad política, económica y social de los Estados Unidos con una perspectiva dirigida a la audiencia hispanohablante.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
   <programme start="20261208050000 -0500" stop="20261208060000 -0500" channel="NTN24.co">
     <title lang="es">El punto clave de la noticia</title>
     <desc lang="es">Un programa que repasa los hechos más destacados de la agenda de noticias nacional e internacional.</desc>
@@ -54703,475 +54194,20 @@
     <desc lang="es">Un programa que aborda lo más destacado de la agenda de noticias nacional e internacional. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.</desc>
     <category lang="es">Noticiero</category>
   </programme>
-  <programme start="20261208040000 -0500" stop="20261208050000 -0500" channel="Pasiones.co">
-    <title lang="es">La chica del momento</title>
-    <desc lang="es">A finales de los años cincuenta, Beatriz llega a Río de Janeiro con el objetivo de reencontrarse con su madre, Clarice. Su camino se termina cruzando con el de un empresario y se enamoran, pero ella no es aceptada por la familia del hombre.</desc>
-    <category lang="es">Telenovela</category>
+  <programme start="20261208120000 -0500" stop="20261209000000 -0500" channel="Pasiones.co">
+    <title lang="es">Pasiones Latam</title>
   </programme>
-  <programme start="20261208050000 -0500" stop="20261208060000 -0500" channel="Pasiones.co">
-    <title lang="es">Tres hermanas</title>
-    <desc lang="es">Estas tres hermanas son cercanas en edad, pero muy diferentes la una de la otra. Ellas comparten el amor, la amistad y la hermandad pero tendrán que dejar sus diferencias de lado para afrontar sus destinos.</desc>
-    <category lang="es">Drama</category>
+  <programme start="20261209000000 -0500" stop="20261209120000 -0500" channel="Pasiones.co">
+    <title lang="es">Pasiones Latam</title>
   </programme>
-  <programme start="20261208060000 -0500" stop="20261208070000 -0500" channel="Pasiones.co">
-    <title lang="es">Rosa Diamante</title>
-    <desc lang="es">Rosa es una linda jóven que por trampas del destino crece en un prestigioso internado. Es el mismo destino quién la junta con José Ignácio Altamirano, a quién conoce a través de un desagradable acontecimiento.</desc>
-    <category lang="es">Telenovela</category>
+  <programme start="20261209120000 -0500" stop="20261210000000 -0500" channel="Pasiones.co">
+    <title lang="es">Pasiones Latam</title>
   </programme>
-  <programme start="20261208070000 -0500" stop="20261208080000 -0500" channel="Pasiones.co">
-    <title lang="es">Corona de lágrimas</title>
-    <desc lang="es">Doña Refugio Chavero es una viuda con tres hijos, que trabaja por sacarlos adelante, Fernando ambicioso y engreído; Edmundo, quien se la pasa en los billares; y Nacho, trabaja en un taller mecánico.</desc>
-    <category lang="es">Telenovela</category>
+  <programme start="20261210000000 -0500" stop="20261210120000 -0500" channel="Pasiones.co">
+    <title lang="es">Pasiones Latam</title>
   </programme>
-  <programme start="20261208080000 -0500" stop="20261208090000 -0500" channel="Pasiones.co">
-    <title lang="es">La chica del momento</title>
-    <desc lang="es">A finales de los años cincuenta, Beatriz llega a Río de Janeiro con el objetivo de reencontrarse con su madre, Clarice. Su camino se termina cruzando con el de un empresario y se enamoran, pero ella no es aceptada por la familia del hombre.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261208090000 -0500" stop="20261208100000 -0500" channel="Pasiones.co">
-    <title lang="es">Renacer</title>
-    <desc lang="es">Bahar retoma su carrera médica tras superar una grave enfermedad, enfrentándose a la oposición de su esposo infiel, Timur, con el apoyo de Evren y su hijo Aziz.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261208100000 -0500" stop="20261208110000 -0500" channel="Pasiones.co">
-    <title lang="es">Un mundo maravilloso</title>
-    <desc lang="es">Esta serie le permitirá al público conocer todo acerca de los lugares más espectaculares de la Tierra, sus civilizaciones y culturas. Un Mundo Maravilloso es el entorno perfecto para quienes buscan emoción.</desc>
-    <category lang="es">Especial</category>
-  </programme>
-  <programme start="20261208110000 -0500" stop="20261208120000 -0500" channel="Pasiones.co">
-    <title lang="es">Rosa Diamante</title>
-    <desc lang="es">Rosa es una linda jóven que por trampas del destino crece en un prestigioso internado. Es el mismo destino quién la junta con José Ignácio Altamirano, a quién conoce a través de un desagradable acontecimiento.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261208120000 -0500" stop="20261208130000 -0500" channel="Pasiones.co">
-    <title lang="es">Corona de lágrimas</title>
-    <desc lang="es">Doña Refugio Chavero es una viuda con tres hijos, que trabaja por sacarlos adelante, Fernando ambicioso y engreído; Edmundo, quien se la pasa en los billares; y Nacho, trabaja en un taller mecánico.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261208130000 -0500" stop="20261208140000 -0500" channel="Pasiones.co">
-    <title lang="es">Renacer</title>
-    <desc lang="es">Bahar retoma su carrera médica tras superar una grave enfermedad, enfrentándose a la oposición de su esposo infiel, Timur, con el apoyo de Evren y su hijo Aziz.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261208140000 -0500" stop="20261208150000 -0500" channel="Pasiones.co">
-    <title lang="es">La chica del momento</title>
-    <desc lang="es">A finales de los años cincuenta, Beatriz llega a Río de Janeiro con el objetivo de reencontrarse con su madre, Clarice. Su camino se termina cruzando con el de un empresario y se enamoran, pero ella no es aceptada por la familia del hombre.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261208150000 -0500" stop="20261208160000 -0500" channel="Pasiones.co">
-    <title lang="es">Tres hermanas</title>
-    <desc lang="es">Estas tres hermanas son cercanas en edad, pero muy diferentes la una de la otra. Ellas comparten el amor, la amistad y la hermandad pero tendrán que dejar sus diferencias de lado para afrontar sus destinos.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261208160000 -0500" stop="20261208170000 -0500" channel="Pasiones.co">
-    <title lang="es">Un mundo maravilloso</title>
-    <desc lang="es">Esta serie le permitirá al público conocer todo acerca de los lugares más espectaculares de la Tierra, sus civilizaciones y culturas. Un Mundo Maravilloso es el entorno perfecto para quienes buscan emoción.</desc>
-    <category lang="es">Especial</category>
-  </programme>
-  <programme start="20261208170000 -0500" stop="20261208180000 -0500" channel="Pasiones.co">
-    <title lang="es">Renacer</title>
-    <desc lang="es">Bahar retoma su carrera médica tras superar una grave enfermedad, enfrentándose a la oposición de su esposo infiel, Timur, con el apoyo de Evren y su hijo Aziz.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261208180000 -0500" stop="20261208190000 -0500" channel="Pasiones.co">
-    <title lang="es">Rosa Diamante</title>
-    <desc lang="es">Rosa es una linda jóven que por trampas del destino crece en un prestigioso internado. Es el mismo destino quién la junta con José Ignácio Altamirano, a quién conoce a través de un desagradable acontecimiento.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261208190000 -0500" stop="20261208200000 -0500" channel="Pasiones.co">
-    <title lang="es">Corona de lágrimas</title>
-    <desc lang="es">Doña Refugio Chavero es una viuda con tres hijos, que trabaja por sacarlos adelante, Fernando ambicioso y engreído; Edmundo, quien se la pasa en los billares; y Nacho, trabaja en un taller mecánico.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261208200000 -0500" stop="20261208210000 -0500" channel="Pasiones.co">
-    <title lang="es">Tres hermanas</title>
-    <desc lang="es">Estas tres hermanas son cercanas en edad, pero muy diferentes la una de la otra. Ellas comparten el amor, la amistad y la hermandad pero tendrán que dejar sus diferencias de lado para afrontar sus destinos.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261208210000 -0500" stop="20261208220000 -0500" channel="Pasiones.co">
-    <title lang="es">La chica del momento</title>
-    <desc lang="es">A finales de los años cincuenta, Beatriz llega a Río de Janeiro con el objetivo de reencontrarse con su madre, Clarice. Su camino se termina cruzando con el de un empresario y se enamoran, pero ella no es aceptada por la familia del hombre.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261208220000 -0500" stop="20261208230000 -0500" channel="Pasiones.co">
-    <title lang="es">Corona de lágrimas</title>
-    <desc lang="es">Doña Refugio Chavero es una viuda con tres hijos, que trabaja por sacarlos adelante, Fernando ambicioso y engreído; Edmundo, quien se la pasa en los billares; y Nacho, trabaja en un taller mecánico.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261208230000 -0500" stop="20261209000000 -0500" channel="Pasiones.co">
-    <title lang="es">Rosa Diamante</title>
-    <desc lang="es">Rosa es una linda jóven que por trampas del destino crece en un prestigioso internado. Es el mismo destino quién la junta con José Ignácio Altamirano, a quién conoce a través de un desagradable acontecimiento.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261209000000 -0500" stop="20261209010000 -0500" channel="Pasiones.co">
-    <title lang="es">La chica del momento</title>
-    <desc lang="es">A finales de los años cincuenta, Beatriz llega a Río de Janeiro con el objetivo de reencontrarse con su madre, Clarice. Su camino se termina cruzando con el de un empresario y se enamoran, pero ella no es aceptada por la familia del hombre.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261209010000 -0500" stop="20261209020000 -0500" channel="Pasiones.co">
-    <title lang="es">Renacer</title>
-    <desc lang="es">Bahar retoma su carrera médica tras superar una grave enfermedad, enfrentándose a la oposición de su esposo infiel, Timur, con el apoyo de Evren y su hijo Aziz.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261209020000 -0500" stop="20261209030000 -0500" channel="Pasiones.co">
-    <title lang="es">Un mundo maravilloso</title>
-    <desc lang="es">Esta serie le permitirá al público conocer todo acerca de los lugares más espectaculares de la Tierra, sus civilizaciones y culturas. Un Mundo Maravilloso es el entorno perfecto para quienes buscan emoción.</desc>
-    <category lang="es">Especial</category>
-  </programme>
-  <programme start="20261209030000 -0500" stop="20261209040000 -0500" channel="Pasiones.co">
-    <title lang="es">Corona de lágrimas</title>
-    <desc lang="es">Doña Refugio Chavero es una viuda con tres hijos, que trabaja por sacarlos adelante, Fernando ambicioso y engreído; Edmundo, quien se la pasa en los billares; y Nacho, trabaja en un taller mecánico.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261209040000 -0500" stop="20261209050000 -0500" channel="Pasiones.co">
-    <title lang="es">La chica del momento</title>
-    <desc lang="es">A finales de los años cincuenta, Beatriz llega a Río de Janeiro con el objetivo de reencontrarse con su madre, Clarice. Su camino se termina cruzando con el de un empresario y se enamoran, pero ella no es aceptada por la familia del hombre.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261209050000 -0500" stop="20261209060000 -0500" channel="Pasiones.co">
-    <title lang="es">Tres hermanas</title>
-    <desc lang="es">Estas tres hermanas son cercanas en edad, pero muy diferentes la una de la otra. Ellas comparten el amor, la amistad y la hermandad pero tendrán que dejar sus diferencias de lado para afrontar sus destinos.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261209060000 -0500" stop="20261209070000 -0500" channel="Pasiones.co">
-    <title lang="es">Rosa Diamante</title>
-    <desc lang="es">Rosa es una linda jóven que por trampas del destino crece en un prestigioso internado. Es el mismo destino quién la junta con José Ignácio Altamirano, a quién conoce a través de un desagradable acontecimiento.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261209070000 -0500" stop="20261209080000 -0500" channel="Pasiones.co">
-    <title lang="es">Corona de lágrimas</title>
-    <desc lang="es">Doña Refugio Chavero es una viuda con tres hijos, que trabaja por sacarlos adelante, Fernando ambicioso y engreído; Edmundo, quien se la pasa en los billares; y Nacho, trabaja en un taller mecánico.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261209080000 -0500" stop="20261209090000 -0500" channel="Pasiones.co">
-    <title lang="es">La chica del momento</title>
-    <desc lang="es">A finales de los años cincuenta, Beatriz llega a Río de Janeiro con el objetivo de reencontrarse con su madre, Clarice. Su camino se termina cruzando con el de un empresario y se enamoran, pero ella no es aceptada por la familia del hombre.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261209090000 -0500" stop="20261209100000 -0500" channel="Pasiones.co">
-    <title lang="es">Renacer</title>
-    <desc lang="es">Bahar retoma su carrera médica tras superar una grave enfermedad, enfrentándose a la oposición de su esposo infiel, Timur, con el apoyo de Evren y su hijo Aziz.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261209100000 -0500" stop="20261209110000 -0500" channel="Pasiones.co">
-    <title lang="es">Un mundo maravilloso</title>
-    <desc lang="es">Esta serie le permitirá al público conocer todo acerca de los lugares más espectaculares de la Tierra, sus civilizaciones y culturas. Un Mundo Maravilloso es el entorno perfecto para quienes buscan emoción.</desc>
-    <category lang="es">Especial</category>
-  </programme>
-  <programme start="20261209110000 -0500" stop="20261209120000 -0500" channel="Pasiones.co">
-    <title lang="es">Rosa Diamante</title>
-    <desc lang="es">Rosa es una linda jóven que por trampas del destino crece en un prestigioso internado. Es el mismo destino quién la junta con José Ignácio Altamirano, a quién conoce a través de un desagradable acontecimiento.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261209120000 -0500" stop="20261209130000 -0500" channel="Pasiones.co">
-    <title lang="es">Corona de lágrimas</title>
-    <desc lang="es">Doña Refugio Chavero es una viuda con tres hijos, que trabaja por sacarlos adelante, Fernando ambicioso y engreído; Edmundo, quien se la pasa en los billares; y Nacho, trabaja en un taller mecánico.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261209130000 -0500" stop="20261209140000 -0500" channel="Pasiones.co">
-    <title lang="es">Renacer</title>
-    <desc lang="es">Bahar retoma su carrera médica tras superar una grave enfermedad, enfrentándose a la oposición de su esposo infiel, Timur, con el apoyo de Evren y su hijo Aziz.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261209140000 -0500" stop="20261209150000 -0500" channel="Pasiones.co">
-    <title lang="es">La chica del momento</title>
-    <desc lang="es">A finales de los años cincuenta, Beatriz llega a Río de Janeiro con el objetivo de reencontrarse con su madre, Clarice. Su camino se termina cruzando con el de un empresario y se enamoran, pero ella no es aceptada por la familia del hombre.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261209150000 -0500" stop="20261209160000 -0500" channel="Pasiones.co">
-    <title lang="es">Tres hermanas</title>
-    <desc lang="es">Estas tres hermanas son cercanas en edad, pero muy diferentes la una de la otra. Ellas comparten el amor, la amistad y la hermandad pero tendrán que dejar sus diferencias de lado para afrontar sus destinos.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261209160000 -0500" stop="20261209170000 -0500" channel="Pasiones.co">
-    <title lang="es">Un mundo maravilloso</title>
-    <desc lang="es">Esta serie le permitirá al público conocer todo acerca de los lugares más espectaculares de la Tierra, sus civilizaciones y culturas. Un Mundo Maravilloso es el entorno perfecto para quienes buscan emoción.</desc>
-    <category lang="es">Especial</category>
-  </programme>
-  <programme start="20261209170000 -0500" stop="20261209180000 -0500" channel="Pasiones.co">
-    <title lang="es">Renacer</title>
-    <desc lang="es">Bahar retoma su carrera médica tras superar una grave enfermedad, enfrentándose a la oposición de su esposo infiel, Timur, con el apoyo de Evren y su hijo Aziz.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261209180000 -0500" stop="20261209190000 -0500" channel="Pasiones.co">
-    <title lang="es">Rosa Diamante</title>
-    <desc lang="es">Rosa es una linda jóven que por trampas del destino crece en un prestigioso internado. Es el mismo destino quién la junta con José Ignácio Altamirano, a quién conoce a través de un desagradable acontecimiento.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261209190000 -0500" stop="20261209200000 -0500" channel="Pasiones.co">
-    <title lang="es">Corona de lágrimas</title>
-    <desc lang="es">Doña Refugio Chavero es una viuda con tres hijos, que trabaja por sacarlos adelante, Fernando ambicioso y engreído; Edmundo, quien se la pasa en los billares; y Nacho, trabaja en un taller mecánico.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261209200000 -0500" stop="20261209210000 -0500" channel="Pasiones.co">
-    <title lang="es">Tres hermanas</title>
-    <desc lang="es">Estas tres hermanas son cercanas en edad, pero muy diferentes la una de la otra. Ellas comparten el amor, la amistad y la hermandad pero tendrán que dejar sus diferencias de lado para afrontar sus destinos.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261209210000 -0500" stop="20261209220000 -0500" channel="Pasiones.co">
-    <title lang="es">La chica del momento</title>
-    <desc lang="es">A finales de los años cincuenta, Beatriz llega a Río de Janeiro con el objetivo de reencontrarse con su madre, Clarice. Su camino se termina cruzando con el de un empresario y se enamoran, pero ella no es aceptada por la familia del hombre.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261209220000 -0500" stop="20261209230000 -0500" channel="Pasiones.co">
-    <title lang="es">Corona de lágrimas</title>
-    <desc lang="es">Doña Refugio Chavero es una viuda con tres hijos, que trabaja por sacarlos adelante, Fernando ambicioso y engreído; Edmundo, quien se la pasa en los billares; y Nacho, trabaja en un taller mecánico.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261209230000 -0500" stop="20261210000000 -0500" channel="Pasiones.co">
-    <title lang="es">Rosa Diamante</title>
-    <desc lang="es">Rosa es una linda jóven que por trampas del destino crece en un prestigioso internado. Es el mismo destino quién la junta con José Ignácio Altamirano, a quién conoce a través de un desagradable acontecimiento.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261210000000 -0500" stop="20261210010000 -0500" channel="Pasiones.co">
-    <title lang="es">La chica del momento</title>
-    <desc lang="es">A finales de los años cincuenta, Beatriz llega a Río de Janeiro con el objetivo de reencontrarse con su madre, Clarice. Su camino se termina cruzando con el de un empresario y se enamoran, pero ella no es aceptada por la familia del hombre.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261210010000 -0500" stop="20261210020000 -0500" channel="Pasiones.co">
-    <title lang="es">Renacer</title>
-    <desc lang="es">Bahar retoma su carrera médica tras superar una grave enfermedad, enfrentándose a la oposición de su esposo infiel, Timur, con el apoyo de Evren y su hijo Aziz.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261210020000 -0500" stop="20261210030000 -0500" channel="Pasiones.co">
-    <title lang="es">Un mundo maravilloso</title>
-    <desc lang="es">Esta serie le permitirá al público conocer todo acerca de los lugares más espectaculares de la Tierra, sus civilizaciones y culturas. Un Mundo Maravilloso es el entorno perfecto para quienes buscan emoción.</desc>
-    <category lang="es">Especial</category>
-  </programme>
-  <programme start="20261210030000 -0500" stop="20261210040000 -0500" channel="Pasiones.co">
-    <title lang="es">Corona de lágrimas</title>
-    <desc lang="es">Doña Refugio Chavero es una viuda con tres hijos, que trabaja por sacarlos adelante, Fernando ambicioso y engreído; Edmundo, quien se la pasa en los billares; y Nacho, trabaja en un taller mecánico.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261210040000 -0500" stop="20261210050000 -0500" channel="Pasiones.co">
-    <title lang="es">La chica del momento</title>
-    <desc lang="es">A finales de los años cincuenta, Beatriz llega a Río de Janeiro con el objetivo de reencontrarse con su madre, Clarice. Su camino se termina cruzando con el de un empresario y se enamoran, pero ella no es aceptada por la familia del hombre.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261210050000 -0500" stop="20261210060000 -0500" channel="Pasiones.co">
-    <title lang="es">Tres hermanas</title>
-    <desc lang="es">Estas tres hermanas son cercanas en edad, pero muy diferentes la una de la otra. Ellas comparten el amor, la amistad y la hermandad pero tendrán que dejar sus diferencias de lado para afrontar sus destinos.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261210060000 -0500" stop="20261210070000 -0500" channel="Pasiones.co">
-    <title lang="es">Rosa Diamante</title>
-    <desc lang="es">Rosa es una linda jóven que por trampas del destino crece en un prestigioso internado. Es el mismo destino quién la junta con José Ignácio Altamirano, a quién conoce a través de un desagradable acontecimiento.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261210070000 -0500" stop="20261210080000 -0500" channel="Pasiones.co">
-    <title lang="es">Corona de lágrimas</title>
-    <desc lang="es">Doña Refugio Chavero es una viuda con tres hijos, que trabaja por sacarlos adelante, Fernando ambicioso y engreído; Edmundo, quien se la pasa en los billares; y Nacho, trabaja en un taller mecánico.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261210080000 -0500" stop="20261210090000 -0500" channel="Pasiones.co">
-    <title lang="es">La chica del momento</title>
-    <desc lang="es">A finales de los años cincuenta, Beatriz llega a Río de Janeiro con el objetivo de reencontrarse con su madre, Clarice. Su camino se termina cruzando con el de un empresario y se enamoran, pero ella no es aceptada por la familia del hombre.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261210090000 -0500" stop="20261210100000 -0500" channel="Pasiones.co">
-    <title lang="es">Renacer</title>
-    <desc lang="es">Bahar retoma su carrera médica tras superar una grave enfermedad, enfrentándose a la oposición de su esposo infiel, Timur, con el apoyo de Evren y su hijo Aziz.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261210100000 -0500" stop="20261210110000 -0500" channel="Pasiones.co">
-    <title lang="es">Un mundo maravilloso</title>
-    <desc lang="es">Esta serie le permitirá al público conocer todo acerca de los lugares más espectaculares de la Tierra, sus civilizaciones y culturas. Un Mundo Maravilloso es el entorno perfecto para quienes buscan emoción.</desc>
-    <category lang="es">Especial</category>
-  </programme>
-  <programme start="20261210110000 -0500" stop="20261210120000 -0500" channel="Pasiones.co">
-    <title lang="es">Rosa Diamante</title>
-    <desc lang="es">Rosa es una linda jóven que por trampas del destino crece en un prestigioso internado. Es el mismo destino quién la junta con José Ignácio Altamirano, a quién conoce a través de un desagradable acontecimiento.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261210120000 -0500" stop="20261210130000 -0500" channel="Pasiones.co">
-    <title lang="es">Corona de lágrimas</title>
-    <desc lang="es">Doña Refugio Chavero es una viuda con tres hijos, que trabaja por sacarlos adelante, Fernando ambicioso y engreído; Edmundo, quien se la pasa en los billares; y Nacho, trabaja en un taller mecánico.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261210130000 -0500" stop="20261210140000 -0500" channel="Pasiones.co">
-    <title lang="es">Renacer</title>
-    <desc lang="es">Bahar retoma su carrera médica tras superar una grave enfermedad, enfrentándose a la oposición de su esposo infiel, Timur, con el apoyo de Evren y su hijo Aziz.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261210140000 -0500" stop="20261210150000 -0500" channel="Pasiones.co">
-    <title lang="es">La chica del momento</title>
-    <desc lang="es">A finales de los años cincuenta, Beatriz llega a Río de Janeiro con el objetivo de reencontrarse con su madre, Clarice. Su camino se termina cruzando con el de un empresario y se enamoran, pero ella no es aceptada por la familia del hombre.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261210150000 -0500" stop="20261210160000 -0500" channel="Pasiones.co">
-    <title lang="es">Tres hermanas</title>
-    <desc lang="es">Estas tres hermanas son cercanas en edad, pero muy diferentes la una de la otra. Ellas comparten el amor, la amistad y la hermandad pero tendrán que dejar sus diferencias de lado para afrontar sus destinos.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261210160000 -0500" stop="20261210170000 -0500" channel="Pasiones.co">
-    <title lang="es">Un mundo maravilloso</title>
-    <desc lang="es">Esta serie le permitirá al público conocer todo acerca de los lugares más espectaculares de la Tierra, sus civilizaciones y culturas. Un Mundo Maravilloso es el entorno perfecto para quienes buscan emoción.</desc>
-    <category lang="es">Especial</category>
-  </programme>
-  <programme start="20261210170000 -0500" stop="20261210180000 -0500" channel="Pasiones.co">
-    <title lang="es">Renacer</title>
-    <desc lang="es">Bahar retoma su carrera médica tras superar una grave enfermedad, enfrentándose a la oposición de su esposo infiel, Timur, con el apoyo de Evren y su hijo Aziz.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261210180000 -0500" stop="20261210190000 -0500" channel="Pasiones.co">
-    <title lang="es">Rosa Diamante</title>
-    <desc lang="es">Rosa es una linda jóven que por trampas del destino crece en un prestigioso internado. Es el mismo destino quién la junta con José Ignácio Altamirano, a quién conoce a través de un desagradable acontecimiento.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261210190000 -0500" stop="20261210200000 -0500" channel="Pasiones.co">
-    <title lang="es">Corona de lágrimas</title>
-    <desc lang="es">Doña Refugio Chavero es una viuda con tres hijos, que trabaja por sacarlos adelante, Fernando ambicioso y engreído; Edmundo, quien se la pasa en los billares; y Nacho, trabaja en un taller mecánico.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261210200000 -0500" stop="20261210210000 -0500" channel="Pasiones.co">
-    <title lang="es">Tres hermanas</title>
-    <desc lang="es">Estas tres hermanas son cercanas en edad, pero muy diferentes la una de la otra. Ellas comparten el amor, la amistad y la hermandad pero tendrán que dejar sus diferencias de lado para afrontar sus destinos.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261210210000 -0500" stop="20261210220000 -0500" channel="Pasiones.co">
-    <title lang="es">La chica del momento</title>
-    <desc lang="es">A finales de los años cincuenta, Beatriz llega a Río de Janeiro con el objetivo de reencontrarse con su madre, Clarice. Su camino se termina cruzando con el de un empresario y se enamoran, pero ella no es aceptada por la familia del hombre.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261210220000 -0500" stop="20261210230000 -0500" channel="Pasiones.co">
-    <title lang="es">Corona de lágrimas</title>
-    <desc lang="es">Doña Refugio Chavero es una viuda con tres hijos, que trabaja por sacarlos adelante, Fernando ambicioso y engreído; Edmundo, quien se la pasa en los billares; y Nacho, trabaja en un taller mecánico.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261210230000 -0500" stop="20261211000000 -0500" channel="Pasiones.co">
-    <title lang="es">Rosa Diamante</title>
-    <desc lang="es">Rosa es una linda jóven que por trampas del destino crece en un prestigioso internado. Es el mismo destino quién la junta con José Ignácio Altamirano, a quién conoce a través de un desagradable acontecimiento.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261211000000 -0500" stop="20261211010000 -0500" channel="Pasiones.co">
-    <title lang="es">La chica del momento</title>
-    <desc lang="es">A finales de los años cincuenta, Beatriz llega a Río de Janeiro con el objetivo de reencontrarse con su madre, Clarice. Su camino se termina cruzando con el de un empresario y se enamoran, pero ella no es aceptada por la familia del hombre.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261211010000 -0500" stop="20261211020000 -0500" channel="Pasiones.co">
-    <title lang="es">Renacer</title>
-    <desc lang="es">Bahar retoma su carrera médica tras superar una grave enfermedad, enfrentándose a la oposición de su esposo infiel, Timur, con el apoyo de Evren y su hijo Aziz.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261211020000 -0500" stop="20261211030000 -0500" channel="Pasiones.co">
-    <title lang="es">Un mundo maravilloso</title>
-    <desc lang="es">Esta serie le permitirá al público conocer todo acerca de los lugares más espectaculares de la Tierra, sus civilizaciones y culturas. Un Mundo Maravilloso es el entorno perfecto para quienes buscan emoción.</desc>
-    <category lang="es">Especial</category>
-  </programme>
-  <programme start="20261211030000 -0500" stop="20261211040000 -0500" channel="Pasiones.co">
-    <title lang="es">Corona de lágrimas</title>
-    <desc lang="es">Doña Refugio Chavero es una viuda con tres hijos, que trabaja por sacarlos adelante, Fernando ambicioso y engreído; Edmundo, quien se la pasa en los billares; y Nacho, trabaja en un taller mecánico.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261211040000 -0500" stop="20261211050000 -0500" channel="Pasiones.co">
-    <title lang="es">La chica del momento</title>
-    <desc lang="es">A finales de los años cincuenta, Beatriz llega a Río de Janeiro con el objetivo de reencontrarse con su madre, Clarice. Su camino se termina cruzando con el de un empresario y se enamoran, pero ella no es aceptada por la familia del hombre.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261211050000 -0500" stop="20261211060000 -0500" channel="Pasiones.co">
-    <title lang="es">Tres hermanas</title>
-    <desc lang="es">Estas tres hermanas son cercanas en edad, pero muy diferentes la una de la otra. Ellas comparten el amor, la amistad y la hermandad pero tendrán que dejar sus diferencias de lado para afrontar sus destinos.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261211060000 -0500" stop="20261211070000 -0500" channel="Pasiones.co">
-    <title lang="es">Rosa Diamante</title>
-    <desc lang="es">Rosa es una linda jóven que por trampas del destino crece en un prestigioso internado. Es el mismo destino quién la junta con José Ignácio Altamirano, a quién conoce a través de un desagradable acontecimiento.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261211070000 -0500" stop="20261211080000 -0500" channel="Pasiones.co">
-    <title lang="es">Corona de lágrimas</title>
-    <desc lang="es">Doña Refugio Chavero es una viuda con tres hijos, que trabaja por sacarlos adelante, Fernando ambicioso y engreído; Edmundo, quien se la pasa en los billares; y Nacho, trabaja en un taller mecánico.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261211080000 -0500" stop="20261211090000 -0500" channel="Pasiones.co">
-    <title lang="es">La chica del momento</title>
-    <desc lang="es">A finales de los años cincuenta, Beatriz llega a Río de Janeiro con el objetivo de reencontrarse con su madre, Clarice. Su camino se termina cruzando con el de un empresario y se enamoran, pero ella no es aceptada por la familia del hombre.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261211090000 -0500" stop="20261211100000 -0500" channel="Pasiones.co">
-    <title lang="es">Renacer</title>
-    <desc lang="es">Bahar retoma su carrera médica tras superar una grave enfermedad, enfrentándose a la oposición de su esposo infiel, Timur, con el apoyo de Evren y su hijo Aziz.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261211100000 -0500" stop="20261211110000 -0500" channel="Pasiones.co">
-    <title lang="es">Un mundo maravilloso</title>
-    <desc lang="es">Esta serie le permitirá al público conocer todo acerca de los lugares más espectaculares de la Tierra, sus civilizaciones y culturas. Un Mundo Maravilloso es el entorno perfecto para quienes buscan emoción.</desc>
-    <category lang="es">Especial</category>
-  </programme>
-  <programme start="20261211110000 -0500" stop="20261211120000 -0500" channel="Pasiones.co">
-    <title lang="es">Rosa Diamante</title>
-    <desc lang="es">Rosa es una linda jóven que por trampas del destino crece en un prestigioso internado. Es el mismo destino quién la junta con José Ignácio Altamirano, a quién conoce a través de un desagradable acontecimiento.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261211120000 -0500" stop="20261211130000 -0500" channel="Pasiones.co">
-    <title lang="es">Corona de lágrimas</title>
-    <desc lang="es">Doña Refugio Chavero es una viuda con tres hijos, que trabaja por sacarlos adelante, Fernando ambicioso y engreído; Edmundo, quien se la pasa en los billares; y Nacho, trabaja en un taller mecánico.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261211130000 -0500" stop="20261211140000 -0500" channel="Pasiones.co">
-    <title lang="es">Renacer</title>
-    <desc lang="es">Bahar retoma su carrera médica tras superar una grave enfermedad, enfrentándose a la oposición de su esposo infiel, Timur, con el apoyo de Evren y su hijo Aziz.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261211140000 -0500" stop="20261211150000 -0500" channel="Pasiones.co">
-    <title lang="es">La chica del momento</title>
-    <desc lang="es">A finales de los años cincuenta, Beatriz llega a Río de Janeiro con el objetivo de reencontrarse con su madre, Clarice. Su camino se termina cruzando con el de un empresario y se enamoran, pero ella no es aceptada por la familia del hombre.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261211150000 -0500" stop="20261211160000 -0500" channel="Pasiones.co">
-    <title lang="es">Tres hermanas</title>
-    <desc lang="es">Estas tres hermanas son cercanas en edad, pero muy diferentes la una de la otra. Ellas comparten el amor, la amistad y la hermandad pero tendrán que dejar sus diferencias de lado para afrontar sus destinos.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261211160000 -0500" stop="20261211170000 -0500" channel="Pasiones.co">
-    <title lang="es">Un mundo maravilloso</title>
-    <desc lang="es">Esta serie le permitirá al público conocer todo acerca de los lugares más espectaculares de la Tierra, sus civilizaciones y culturas. Un Mundo Maravilloso es el entorno perfecto para quienes buscan emoción.</desc>
-    <category lang="es">Especial</category>
-  </programme>
-  <programme start="20261211170000 -0500" stop="20261211180000 -0500" channel="Pasiones.co">
-    <title lang="es">Renacer</title>
-    <desc lang="es">Bahar retoma su carrera médica tras superar una grave enfermedad, enfrentándose a la oposición de su esposo infiel, Timur, con el apoyo de Evren y su hijo Aziz.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261211180000 -0500" stop="20261211190000 -0500" channel="Pasiones.co">
-    <title lang="es">Rosa Diamante</title>
-    <desc lang="es">Rosa es una linda jóven que por trampas del destino crece en un prestigioso internado. Es el mismo destino quién la junta con José Ignácio Altamirano, a quién conoce a través de un desagradable acontecimiento.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261211190000 -0500" stop="20261211200000 -0500" channel="Pasiones.co">
-    <title lang="es">Corona de lágrimas</title>
-    <desc lang="es">Doña Refugio Chavero es una viuda con tres hijos, que trabaja por sacarlos adelante, Fernando ambicioso y engreído; Edmundo, quien se la pasa en los billares; y Nacho, trabaja en un taller mecánico.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261211200000 -0500" stop="20261211210000 -0500" channel="Pasiones.co">
-    <title lang="es">Tres hermanas</title>
-    <desc lang="es">Estas tres hermanas son cercanas en edad, pero muy diferentes la una de la otra. Ellas comparten el amor, la amistad y la hermandad pero tendrán que dejar sus diferencias de lado para afrontar sus destinos.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261211210000 -0500" stop="20261211220000 -0500" channel="Pasiones.co">
-    <title lang="es">La chica del momento</title>
-    <desc lang="es">A finales de los años cincuenta, Beatriz llega a Río de Janeiro con el objetivo de reencontrarse con su madre, Clarice. Su camino se termina cruzando con el de un empresario y se enamoran, pero ella no es aceptada por la familia del hombre.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261211220000 -0500" stop="20261211230000 -0500" channel="Pasiones.co">
-    <title lang="es">Corona de lágrimas</title>
-    <desc lang="es">Doña Refugio Chavero es una viuda con tres hijos, que trabaja por sacarlos adelante, Fernando ambicioso y engreído; Edmundo, quien se la pasa en los billares; y Nacho, trabaja en un taller mecánico.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261211230000 -0500" stop="20261212000000 -0500" channel="Pasiones.co">
-    <title lang="es">Rosa Diamante</title>
-    <desc lang="es">Rosa es una linda jóven que por trampas del destino crece en un prestigioso internado. Es el mismo destino quién la junta con José Ignácio Altamirano, a quién conoce a través de un desagradable acontecimiento.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261212000000 -0500" stop="20261212010000 -0500" channel="Pasiones.co">
-    <title lang="es">La chica del momento</title>
-    <desc lang="es">A finales de los años cincuenta, Beatriz llega a Río de Janeiro con el objetivo de reencontrarse con su madre, Clarice. Su camino se termina cruzando con el de un empresario y se enamoran, pero ella no es aceptada por la familia del hombre.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261208041000 -0500" stop="20261208050000 -0500" channel="RCN.co">
-    <title lang="es">El Chavo animado</title>
-    <desc lang="es">Chavo vive en una vecindad mexicana, junto a sus amigos Popis, Ñoño, Patty y Quico, y vivirá situaciones alocadas en cada episodio.</desc>
-    <category lang="es">D.Animados</category>
+  <programme start="20261210120000 -0500" stop="20261211000000 -0500" channel="Pasiones.co">
+    <title lang="es">Pasiones Latam</title>
   </programme>
   <programme start="20261208050000 -0500" stop="20261208063000 -0500" channel="RCN.co">
     <title lang="es">Salud para todos</title>
@@ -55506,11 +54542,6 @@
     <title lang="es">Los comediantes de la noche</title>
     <desc lang="es">Un espacio que recopila los mejores shows de stand up comedy, con un humor mordaz e inteligente.</desc>
     <category lang="es">Entretenimientos</category>
-  </programme>
-  <programme start="20261208040000 -0500" stop="20261208050000 -0500" channel="RCNNovelas.co">
-    <title lang="es">Regreso a la Guaca</title>
-    <desc lang="es">Porras, Venegas, Lloreda y Perlaza, pertenecientes a un grupo de soldados del Ejército Nacional de Colombia, encuentran una caleta con millones de dólares.</desc>
-    <category lang="es">Telenovela</category>
   </programme>
   <programme start="20261208050000 -0500" stop="20261208060000 -0500" channel="RCNNovelas.co">
     <title lang="es">Así es la vida</title>
@@ -55972,11 +55003,6 @@
     <desc lang="es">Margarita Vera es una arquitecta que vive electrizada por cuenta de su relación con Adrian Zea, un hombre simpático pero insoportablemente impredecible. Pero a su vida llega Antonio Ríos, el gemelo de Adrián, y cambiará todo.</desc>
     <category lang="es">Telenovela</category>
   </programme>
-  <programme start="20261208040000 -0500" stop="20261208050000 -0500" channel="RCNNuestraTele.co">
-    <title lang="es">Garzón</title>
-    <desc lang="es">Un repaso por todos los momentos de vida del humorista, filósofo, pedagogo, y político Jaime Garzon, recordado por su forma particular de hacer periodismo crítico y humor político sin precedentes.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
   <programme start="20261208050000 -0500" stop="20261208060000 -0500" channel="RCNNuestraTele.co">
     <title lang="es">RCN Noticias</title>
     <desc lang="es">Un espacio para encontrar contenidos de opinión, análisis y debate.</desc>
@@ -56391,16 +55417,6 @@
     <title lang="es">Mujeres sin filtro</title>
     <desc lang="es">Un espacio donde las mujeres hablan como realmente piensan. Relaciones, maternidad, amistad, libertad, duelo, redes sociales y los dilemas de la vida cotidiana se ponen sobre la mesa sin miedo y sin censura.</desc>
     <category lang="es">Cultural</category>
-  </programme>
-  <programme start="20261208043000 -0500" stop="20261208050000 -0500" channel="SenalColombia.co">
-    <title lang="es">Territorio Dulima</title>
-    <desc lang="es">Una muestra del potencial cultural, artístico, deportivo y socio ambiental que tiene el departamento del Tolima. Se invita a descubrir aspectos inéditos de la región como hombres y mujeres que luchan desde su individualidad y colectividad.</desc>
-    <category lang="es">Episodio 1 - Solo</category>
-  </programme>
-  <programme start="20261208050000 -0500" stop="20261208053000 -0500" channel="SenalColombia.co">
-    <title lang="es">Travesías</title>
-    <desc lang="es">Viaja con nosotros para descubrir los paisajes de Santander, en Colombia.</desc>
-    <category lang="es">Episodio 23 - Territorios negros: Pachito</category>
   </programme>
   <programme start="20261208053000 -0500" stop="20261208060000 -0500" channel="SenalColombia.co">
     <title lang="es">Travesías</title>
@@ -57417,10 +56433,6 @@
     <desc lang="es">La patrulla debe llevar más de 40 voluntarios y 2 toneladas de equipos médicos y quirúrgicos hasta Puerto Concordia (Meta). El reto plantea volar hasta San José del Guaviare y luego trasladarse por tierra para empezar a tiempo la brigada.</desc>
     <category lang="es">Temporada 2 Episodio 1 - Puerto Concordia</category>
   </programme>
-  <programme start="20261208040500 -0500" stop="20261208050000 -0500" channel="Sony.co">
-    <title lang="es">Grey's Anatomy : Feel It Still</title>
-    <desc lang="es">Jo regresa para su primer día completo después de su licencia. Owen lucha por mantener la compostura cuando alguien cercano a él es ingresado en Grey Sloan. Bailey se enfrenta a la dinámica de la dirección del hospital.</desc>
-  </programme>
   <programme start="20261208050000 -0500" stop="20261208060000 -0500" channel="Sony.co">
     <title lang="es">The Good Doctor : Critical Support</title>
     <desc lang="es">Charlie sigue poniendo a prueba a Shaun al interrogarlo acerca de su nuevo caso. Morgan no sabe a quién nombrar como guardián legal del bebé, Edén, en caso de que algo le suceda.</desc>
@@ -57685,15 +56697,6 @@
     <title lang="es">The Punisher</title>
     <desc lang="es">Un agente del FBI se convierte en vigilante luego de que un corrupto ejecutivo ordenara el asesinato de su familia.</desc>
   </programme>
-  <programme start="20261208040900 -0500" stop="20261208043400 -0500" channel="SonyMovies.co">
-    <title lang="es">Réquiem por un peluquero</title>
-  </programme>
-  <programme start="20261208043400 -0500" stop="20261208050000 -0500" channel="SonyMovies.co">
-    <title lang="es">El bra favorito de Angie</title>
-  </programme>
-  <programme start="20261208050000 -0500" stop="20261208053000 -0500" channel="SonyMovies.co">
-    <title lang="es">Casada con el trabajo</title>
-  </programme>
   <programme start="20261208053000 -0500" stop="20261208060000 -0500" channel="SonyMovies.co">
     <title lang="es">Emprendedora</title>
   </programme>
@@ -57909,15 +56912,6 @@
   </programme>
   <programme start="20261211183500 -0500" stop="20261211201000 -0500" channel="SonyMovies.co">
     <title lang="es">Esta Navidad</title>
-  </programme>
-  <programme start="20261208040900 -0500" stop="20261208043400 -0500" channel="SonyMovies.uy">
-    <title lang="es">Casados con hijos México</title>
-  </programme>
-  <programme start="20261208043400 -0500" stop="20261208050000 -0500" channel="SonyMovies.uy">
-    <title lang="es">Casados con hijos México</title>
-  </programme>
-  <programme start="20261208050000 -0500" stop="20261208053000 -0500" channel="SonyMovies.uy">
-    <title lang="es">Enloqueciendo Contigo</title>
   </programme>
   <programme start="20261208053000 -0500" stop="20261208060000 -0500" channel="SonyMovies.uy">
     <title lang="es">Enloqueciendo Contigo</title>
@@ -58152,8 +57146,8 @@
   <programme start="20261211231900 -0500" stop="20261212010900 -0500" channel="SonyMovies.uy">
     <title lang="es">Pixeles</title>
   </programme>
-  <programme start="20261208030800 -0500" stop="20261208051500 -0500" channel="Space.co">
-    <title lang="es">Tirador</title>
+  <programme start="20261212010900 -0500" stop="20261212024900 -0500" channel="SonyMovies.uy">
+    <title lang="es">Prisionera del espacio</title>
   </programme>
   <programme start="20261208051500 -0500" stop="20261208055200 -0500" channel="Space.co">
     <title lang="es">Hollywood one on one</title>
@@ -58288,10 +57282,6 @@
   </programme>
   <programme start="20261210174300 -0500" stop="20261210195100 -0500" channel="Space.co">
     <title lang="es">El Karate Kid Parte 2</title>
-  </programme>
-  <programme start="20261208041900 -0500" stop="20261208050200 -0500" channel="StarChannel.co">
-    <title lang="es">Castle : Dressed to Kill</title>
-    <desc lang="es">Cuando la empleada de una revista de modas es hallada muerta, Castle y Beckett deben investigar en el mundo de la moda; la historia de Beckett en el mundo de la moda le permite acceder a una boda sorpresiva.</desc>
   </programme>
   <programme start="20261208050200 -0500" stop="20261208070000 -0500" channel="StarChannel.co">
     <title lang="es">Sin Rodeos</title>
@@ -58464,127 +57454,197 @@
     <title lang="es">La cacería</title>
     <desc lang="es">Doce desconocidos despiertan en el claro de un bosque. No se conocen, pero tienen algo en común: un grupo de millonarios los ha elegido para divertirse cazándolos como si fueran animales salvajes. No obstante, algunos venderán cara su piel.</desc>
   </programme>
-  <programme start="20261208043000 -0500" stop="20261208060000 -0500" channel="StudioUniversal.co">
-    <title lang="es">Jorge el curioso de visita en el salvaje oeste</title>
+  <programme start="20261208053000 -0500" stop="20261208060000 -0500" channel="StudioUniversal.co">
+    <title lang="es">Hollywood on Set</title>
+    <desc lang="es">Descubra el mundo apasionado y desconocido del rodaje y todos los secretos que no se muestran en la televisión.</desc>
   </programme>
   <programme start="20261208060000 -0500" stop="20261208063000 -0500" channel="StudioUniversal.co">
     <title lang="es">Hollywood on Set</title>
+    <desc lang="es">Descubra el mundo apasionado y desconocido del rodaje y todos los secretos que no se muestran en la televisión.</desc>
   </programme>
-  <programme start="20261208063000 -0500" stop="20261208081000 -0500" channel="StudioUniversal.co">
-    <title lang="es">Nuestro mural de Navidad</title>
+  <programme start="20261208063000 -0500" stop="20261208070000 -0500" channel="StudioUniversal.co">
+    <title lang="es">Hollywood on Set</title>
+    <desc lang="es">Descubra el mundo apasionado y desconocido del rodaje y todos los secretos que no se muestran en la televisión.</desc>
   </programme>
-  <programme start="20261208081000 -0500" stop="20261208095000 -0500" channel="StudioUniversal.co">
+  <programme start="20261208070000 -0500" stop="20261208073000 -0500" channel="StudioUniversal.co">
+    <title lang="es">Hollywood on Set : Mujer Maravilla; Las aventuras del Capitán Calzoncillos: la película; Piratas del Caribe: La Venganza de Sala</title>
+    <desc lang="es">Un detrás de cámaras de tres grandes películas: "El capitán del mar: El lado más lejano del mundo", "En compañía del miedo" y "Desaparecidos".</desc>
+  </programme>
+  <programme start="20261208073000 -0500" stop="20261208090000 -0500" channel="StudioUniversal.co">
+    <title lang="es">Our Christmas Mural</title>
+    <desc lang="es">Una madre soltera regresa a su pueblo de la infancia y se une a una maestra para crear un mural para un concurso navideño.</desc>
+  </programme>
+  <programme start="20261208090000 -0500" stop="20261208103000 -0500" channel="StudioUniversal.co">
     <title lang="es">Navidad bajo las estrellas</title>
+    <desc lang="es">Nick pierde el trabajo en las vísperas de Navidad. Sin saber qué hacer, toma un trabajo vendiendo árboles y conoce a Julie y su hijo Matt.</desc>
   </programme>
-  <programme start="20261208095000 -0500" stop="20261208113000 -0500" channel="StudioUniversal.co">
-    <title lang="es">Es la época de la alegría</title>
+  <programme start="20261208103000 -0500" stop="20261208120500 -0500" channel="StudioUniversal.co">
+    <title lang="es">'Tis the Season to Be Merry</title>
+    <desc lang="es">En busca de un nuevo ángulo para su libro sobre las relaciones, Merry se dirige a la nevada Vermont. Pronto encuentra una nueva perspectiva y alegría navideña cuando conoce a un carismático trabajador humanitario llamado Chris.</desc>
   </programme>
-  <programme start="20261208113000 -0500" stop="20261208130500 -0500" channel="StudioUniversal.co">
+  <programme start="20261208120500 -0500" stop="20261208133500 -0500" channel="StudioUniversal.co">
     <title lang="es">Tarjetas de Navidad</title>
   </programme>
-  <programme start="20261208130500 -0500" stop="20261208145000 -0500" channel="StudioUniversal.co">
+  <programme start="20261208133500 -0500" stop="20261208151000 -0500" channel="StudioUniversal.co">
     <title lang="es">Una elección para Navidad</title>
+    <desc lang="es">Ethan, un buen chico, se despierta con una nueva realidad en Navidad. Al inicio se siente complacido con su nueva vida, pero pronto se da cuenta de que no es lo que pensó que sería.</desc>
   </programme>
-  <programme start="20261208145000 -0500" stop="20261208163500 -0500" channel="StudioUniversal.co">
+  <programme start="20261208151000 -0500" stop="20261208165000 -0500" channel="StudioUniversal.co">
     <title lang="es">Una Navidad para recordar</title>
+    <desc lang="es">Si la princesa Colette pudiera pedir un deseo de Navidad, elegiría ser diseñadora de modas. Pero cuando sufre amnesia y trabaja para Wilson James, un diseñador, encuentra tanto su verdadera vocación como a su verdadero amor.</desc>
   </programme>
-  <programme start="20261208163500 -0500" stop="20261208182000 -0500" channel="StudioUniversal.co">
+  <programme start="20261208165000 -0500" stop="20261208182500 -0500" channel="StudioUniversal.co">
     <title lang="es">¿Dónde estás, Navidad?</title>
+    <desc lang="es">Addy desea un año sin Navidad y se despierta en un mundo en blanco y negro. Ahora deberá trabajar junto con el mecánico de la ciudad para restaurar la festividad a todo su esplendor.</desc>
   </programme>
-  <programme start="20261208182000 -0500" stop="20261208200000 -0500" channel="StudioUniversal.co">
+  <programme start="20261208182500 -0500" stop="20261208200000 -0500" channel="StudioUniversal.co">
     <title lang="es">Los novios de las Navidades pasadas</title>
+    <desc lang="es">Lauren, una ejecutiva de marketing, recibe la visita de los fantasmas de cuatro exnovios antes de Navidad.</desc>
   </programme>
-  <programme start="20261208200000 -0500" stop="20261208214500 -0500" channel="StudioUniversal.co">
-    <title lang="es">La casa navideña</title>
+  <programme start="20261208200000 -0500" stop="20261208214000 -0500" channel="StudioUniversal.co">
+    <title lang="es">La Casa Navideña</title>
+    <desc lang="es">Un padre y una madre convocan a sus hijos adultos a su casa en Navidad para anunciarles sobre unas decisiones difíciles que deben tomar.</desc>
   </programme>
-  <programme start="20261208214500 -0500" stop="20261208233000 -0500" channel="StudioUniversal.co">
-    <title lang="es">La casa navideña 2 la competición</title>
+  <programme start="20261208214000 -0500" stop="20261208232000 -0500" channel="StudioUniversal.co">
+    <title lang="es">La Casa Navideña 2: La Competición</title>
   </programme>
-  <programme start="20261208233000 -0500" stop="20261209011500 -0500" channel="StudioUniversal.co">
-    <title lang="es">Bajo el cielo de Navidad</title>
+  <programme start="20261208232000 -0500" stop="20261209010000 -0500" channel="StudioUniversal.co">
+    <title lang="es">Under the Christmas Sky</title>
+    <desc lang="es">El amor surge entre la astronauta Kat y el estricto seguidor de las reglas David mientras trabajan juntos en una exhibición en el planetario que se inaugurará justo antes de Navidad.</desc>
   </programme>
-  <programme start="20261209011500 -0500" stop="20261209025500 -0500" channel="StudioUniversal.co">
+  <programme start="20261209010000 -0500" stop="20261209023500 -0500" channel="StudioUniversal.co">
     <title lang="es">La navidad más dulce</title>
+    <desc lang="es">Una chef pastelera está emocionada de haber llegado a la final de una competición, pero distracciones en su vida amorosa amenazan con llevar abajo su sueño de ganar el gran premio.</desc>
   </programme>
-  <programme start="20261209025500 -0500" stop="20261209042500 -0500" channel="StudioUniversal.co">
-    <title lang="es">Navidad en Evergreen suenan las campanas</title>
+  <programme start="20261209023500 -0500" stop="20261209040000 -0500" channel="StudioUniversal.co">
+    <title lang="es">Navidad en Evergreen: Suenan las campanas</title>
+    <desc lang="es">A medida que se acerca la boda de Michelle, Hannah da un paso al frente para terminar el lanzamiento del nuevo museo Evergreen mientras cuestiona su futuro con Elliot.</desc>
   </programme>
-  <programme start="20261209042500 -0500" stop="20261209060000 -0500" channel="StudioUniversal.co">
+  <programme start="20261209040000 -0500" stop="20261209053000 -0500" channel="StudioUniversal.co">
     <title lang="es">Intercambio navideño</title>
+    <desc lang="es">Durante una comida poco antes de Navidad, unas hermanas gemelas, envidiosas cada una de la vida de la otra, deciden intercambiarse en secreto hasta el día de Navidad. Al hacerlo, aprenden a comprenderse mejor y ser más tolerantes.</desc>
   </programme>
-  <programme start="20261209060000 -0500" stop="20261209074500 -0500" channel="StudioUniversal.co">
+  <programme start="20261209053000 -0500" stop="20261209060000 -0500" channel="StudioUniversal.co">
+    <title lang="es">Hollywood on Set : Dunkerque; Atómica; Annabelle 2: la creación</title>
+    <desc lang="es">El detrás de cámaras de "Dunkirk", "Atómica" y "Annabelle 2: La creación del mal".</desc>
+  </programme>
+  <programme start="20261209060000 -0500" stop="20261209063000 -0500" channel="StudioUniversal.co">
+    <title lang="es">Hollywood on Set : Hasta pronto, Christopher Robin; Feliz día de tu muerte; Tan distinto como yo</title>
+    <desc lang="es">Imágenes del rodaje de "Adiós, Christopher Robin", "Feliz cumpleaños" y "Todos somos iguales".</desc>
+  </programme>
+  <programme start="20261209063000 -0500" stop="20261209070000 -0500" channel="StudioUniversal.co">
+    <title lang="es">Hollywood on Set : Star Wars: Episodio VIII - Los Últimos Jedi; ¡Esto Recién Comienza!; Aprendiendo a Vivir</title>
+    <desc lang="es">Actores y cineastas visionarios comparten detalles y aspectos memorables durante la creación de cada película.</desc>
+  </programme>
+  <programme start="20261209070000 -0500" stop="20261209083500 -0500" channel="StudioUniversal.co">
     <title lang="es">Navidad en Evergreen</title>
+    <desc lang="es">Con la idea de incitar a su novio a que actúe, una veterinaria pide a un domo de nieve que esta sea la Navidad más romántica de todas.</desc>
   </programme>
-  <programme start="20261209074500 -0500" stop="20261209093000 -0500" channel="StudioUniversal.co">
-    <title lang="es">La navidad de una adicta a los zapatos</title>
+  <programme start="20261209083500 -0500" stop="20261209101000 -0500" channel="StudioUniversal.co">
+    <title lang="es">La Navidad de una adicta a los zapatos</title>
+    <desc lang="es">La empleada de una tienda comercial, Noelle, visita las Navidades del pasado, presente y futuro mientras su ángel guardián la ayuda a canalizar sus deseos de contactarse con su padre, obtener su carrera soñada y disfrutar del amor.</desc>
   </programme>
-  <programme start="20261209093000 -0500" stop="20261209111500 -0500" channel="StudioUniversal.co">
-    <title lang="es">Una Navidad para la familia</title>
+  <programme start="20261209101000 -0500" stop="20261209114500 -0500" channel="StudioUniversal.co">
+    <title lang="es">A Season for Family</title>
+    <desc lang="es">El hijo adoptivo de Maddy, Wesley, solo tiene un deseo para Navidad: conocer a su hermano Cody, que fue adoptado en una familia diferente. Las circunstancias pronto unen a los dos hermanos a la vez que surge la atracción entre sus respectivos padres.</desc>
   </programme>
-  <programme start="20261209111500 -0500" stop="20261209130000 -0500" channel="StudioUniversal.co">
+  <programme start="20261209114500 -0500" stop="20261209132500 -0500" channel="StudioUniversal.co">
     <title lang="es">El verdadero sentido de la Navidad</title>
+    <desc lang="es">Para ganarse su fondo fiduciario, y con la ayuda de un atractivo abogado, Evie tiene la tarea de conceder los deseos navideños a las personas que le salvaron la vida la noche de su nacimiento.</desc>
   </programme>
-  <programme start="20261209130000 -0500" stop="20261209144000 -0500" channel="StudioUniversal.co">
-    <title lang="es">Navidad en Graceland En casa para las fiestas</title>
+  <programme start="20261209132500 -0500" stop="20261209150000 -0500" channel="StudioUniversal.co">
+    <title lang="es">Navidad en Graceland: A casa para las fiestas</title>
   </programme>
-  <programme start="20261209144000 -0500" stop="20261209162500 -0500" channel="StudioUniversal.co">
+  <programme start="20261209150000 -0500" stop="20261209164000 -0500" channel="StudioUniversal.co">
     <title lang="es">Navidad en Viena</title>
+    <desc lang="es">Amy, quien acaba de pasar por una ruptura inesperada en su casa en Chicago, piensa que un cambio de aires le vendría bien y decide de forma impulsiva irse de vacaciones con su hermano a Viena.</desc>
   </programme>
-  <programme start="20261209162500 -0500" stop="20261209181500 -0500" channel="StudioUniversal.co">
+  <programme start="20261209164000 -0500" stop="20261209182000 -0500" channel="StudioUniversal.co">
     <title lang="es">Navidad en Aspen</title>
+    <desc lang="es">Durante la celebración de Navidad, Sam propone que se unan para la reunión perfecta de su hermana. Sin embargo, ninguno de ellos está preparado para los desafíos familiares que se avecinan.</desc>
   </programme>
-  <programme start="20261209181500 -0500" stop="20261209200000 -0500" channel="StudioUniversal.co">
+  <programme start="20261209182000 -0500" stop="20261209200000 -0500" channel="StudioUniversal.co">
     <title lang="es">Navidad en Coyote Creek</title>
+    <desc lang="es">Una organizadora de eventos descubre la magia de Navidad con un encantador dúo de padre e hijo, durante la organización de una fiesta navideña en el hotel de su familia.</desc>
   </programme>
-  <programme start="20261209200000 -0500" stop="20261209214500 -0500" channel="StudioUniversal.co">
-    <title lang="es">Navidad de guardia</title>
+  <programme start="20261209200000 -0500" stop="20261209213500 -0500" channel="StudioUniversal.co">
+    <title lang="es">Christmas on Call</title>
+    <desc lang="es">Las vidas de los socorristas en Filadelfia que hacen malabarismos con el trabajo, la vida personal y su dedicación para proteger y servir a su ciudad durante la temporada navideña.</desc>
   </programme>
-  <programme start="20261209214500 -0500" stop="20261209233000 -0500" channel="StudioUniversal.co">
-    <title lang="es">El tesoro navideño</title>
+  <programme start="20261209213500 -0500" stop="20261209231000 -0500" channel="StudioUniversal.co">
+    <title lang="es">El tesoro Navideño</title>
+    <desc lang="es">Una arqueóloga y su exmarido, un experto en antiguas lenguas nórdicas, son enviados a Islandia en Navidad para buscar el legendario tesoro de los Yule Lads.</desc>
   </programme>
-  <programme start="20261209233000 -0500" stop="20261210011500 -0500" channel="StudioUniversal.co">
-    <title lang="es">El retiro de Navidad</title>
+  <programme start="20261209231000 -0500" stop="20261210005000 -0500" channel="StudioUniversal.co">
+    <title lang="es">The Christmas Retreat</title>
+    <desc lang="es">El novio de Kim termina su relación con ella en lugar de proponerle matrimonio, ante esta situación, su madre la lleva a un retiro navideño para que se vuelva a encontrar con el espíritu de la fiesta. En el lugar, conoce a Mark, recién desempleado.</desc>
   </programme>
-  <programme start="20261210011500 -0500" stop="20261210025500 -0500" channel="StudioUniversal.co">
-    <title lang="es">El novio de Navidad de mamá</title>
+  <programme start="20261210005000 -0500" stop="20261210023000 -0500" channel="StudioUniversal.co">
+    <title lang="es">El novio de Navidad de Mamá</title>
+    <desc lang="es">Una precoz niña de 10 años pide un deseo navideño para que su madre adoptiva encuentre el amor verdadero.</desc>
   </programme>
-  <programme start="20261210025500 -0500" stop="20261210043000 -0500" channel="StudioUniversal.co">
-    <title lang="es">Sorpresa de Navidad vecinos inesperados</title>
+  <programme start="20261210023000 -0500" stop="20261210040000 -0500" channel="StudioUniversal.co">
+    <title lang="es">Sorpresa de Navidad: vecinos inesperados</title>
+    <desc lang="es">Emily y Jared esperan volver a celebrar las fiestas juntos, esta vez como pareja. También están listos para trabajar con miembros de la comunidad para que las festividades navideñas de este año sean las mejores.</desc>
   </programme>
-  <programme start="20261210043000 -0500" stop="20261210060000 -0500" channel="StudioUniversal.co">
+  <programme start="20261210040000 -0500" stop="20261210053000 -0500" channel="StudioUniversal.co">
     <title lang="es">La época más colorida del año</title>
+    <desc lang="es">Un maestro de escuela primaria daltónico conoce a una optometrista que lo ayuda a traer color a su vida durante las fiestas.</desc>
+  </programme>
+  <programme start="20261210053000 -0500" stop="20261210060000 -0500" channel="StudioUniversal.co">
+    <title lang="es">Hollywood on Set : The Post: los oscuros secretos del Pentágono; Bright; 12 Valientes</title>
+    <desc lang="es">Actores y cineastas visionarios comparten detalles y aspectos memorables durante la creación de cada película.</desc>
   </programme>
   <programme start="20261210060000 -0500" stop="20261210063000 -0500" channel="StudioUniversal.co">
-    <title lang="es">Hollywood on Set</title>
+    <title lang="es">Hollywood on Set : Operación Red Sparrow; Así es la vida; Círculo de mentiras</title>
+    <desc lang="es">Una espía rusa entrenada en el arte de la seducción. La historia de un espíritu que despierta cada día en un cuerpo diferente. Un profesor que se convierte en el principal sospechoso de un crimen.</desc>
   </programme>
-  <programme start="20261210063000 -0500" stop="20261210081000 -0500" channel="StudioUniversal.co">
-    <title lang="es">Navidad entre amigas</title>
+  <programme start="20261210063000 -0500" stop="20261210070000 -0500" channel="StudioUniversal.co">
+    <title lang="es">Hollywood on Set : Un viaje en el tiempo; Los extraños: Cacería nocturna; Pablo, Apóstol de Cristo</title>
+    <desc lang="es">Actores y cineastas visionarios comparten detalles y aspectos memorables durante la creación de cada película.</desc>
   </programme>
-  <programme start="20261210081000 -0500" stop="20261210095000 -0500" channel="StudioUniversal.co">
+  <programme start="20261210070000 -0500" stop="20261210084000 -0500" channel="StudioUniversal.co">
+    <title lang="es">Never Been Chris'd</title>
+    <desc lang="es">Las amigas Naomi y Liz se reencuentran durante las fiestas con Chris Silver, un amor platónico de la escuela secundaria, formándose un complejo triángulo amoroso que los obliga a realizar un análisis de sus vidas y encontrar el valor de la amistad.</desc>
+  </programme>
+  <programme start="20261210084000 -0500" stop="20261210102000 -0500" channel="StudioUniversal.co">
     <title lang="es">Misterio en Mistletoe Lane</title>
+    <desc lang="es">Recién llegados a la ciudad, Heidi Wicks y sus hijos descubren un misterio navideño en su casa histórica. El historiador y personal de mantenimiento local David los ayuda en su búsqueda y encuentra su propia conexión sorprendente.</desc>
   </programme>
-  <programme start="20261210095000 -0500" stop="20261210112500 -0500" channel="StudioUniversal.co">
-    <title lang="es">Deseos de Navidad</title>
+  <programme start="20261210102000 -0500" stop="20261210115500 -0500" channel="StudioUniversal.co">
+    <title lang="es">Deseos de navidad</title>
+    <desc lang="es">Semanas antes de Navidad, una persona profesional de la decoración de interiores es contratada para decorar la propiedad de un empresario.</desc>
   </programme>
-  <programme start="20261210112500 -0500" stop="20261210130500 -0500" channel="StudioUniversal.co">
+  <programme start="20261210115500 -0500" stop="20261210133000 -0500" channel="StudioUniversal.co">
     <title lang="es">El duodécimo día de Navidad</title>
   </programme>
-  <programme start="20261210130500 -0500" stop="20261210144000 -0500" channel="StudioUniversal.co">
+  <programme start="20261210133000 -0500" stop="20261210150000 -0500" channel="StudioUniversal.co">
     <title lang="es">Concierto de Navidad</title>
+    <desc lang="es">Una pianista reconocida mundialmente redescubre su pasión por la música después de reencontrarse con su ex durante las vacaciones.</desc>
   </programme>
-  <programme start="20261210144000 -0500" stop="20261210162500 -0500" channel="StudioUniversal.co">
+  <programme start="20261210150000 -0500" stop="20261210164000 -0500" channel="StudioUniversal.co">
     <title lang="es">Una Navidad atemporal</title>
+    <desc lang="es">Un hombre viaja desde 1903 hasta 2020, donde se encuentra con un guía turístico en su histórica mansión y vive una Navidad del siglo XXI.</desc>
   </programme>
-  <programme start="20261210162500 -0500" stop="20261210181500 -0500" channel="StudioUniversal.co">
+  <programme start="20261210164000 -0500" stop="20261210182000 -0500" channel="StudioUniversal.co">
     <title lang="es">Amor bajo el muérdago</title>
+    <desc lang="es">La reportera Olivia se infiltra en un popular evento romántico anual para informar al respecto y allí conoce a Thomas, tan escéptico sobre el evento como ella.</desc>
   </programme>
-  <programme start="20261210181500 -0500" stop="20261210200000 -0500" channel="StudioUniversal.co">
-    <title lang="es">Sugarplum la experta en Navidad</title>
+  <programme start="20261210182000 -0500" stop="20261210200000 -0500" channel="StudioUniversal.co">
+    <title lang="es">Sugarplummed</title>
+    <desc lang="es">Emily desea una Navidad perfecta como las que se encuentran en las populares películas de Sugarplum, para su sorpresa, la propia Sugarplum aparece para ayudarla a cumplirlo.</desc>
   </programme>
-  <programme start="20261208040000 -0500" stop="20261208052000 -0500" channel="TCM.co">
-    <title lang="es">El rey del Once</title>
-    <desc lang="es">Ariel cree haber dejado atrás su pasado, distanciado de su progenitor, tras construir una nueva y exitosa vida como economista en Nueva York. Hasta que, llamado por su padre, vuelve a Buenos Aires, al barrio judío de su niñez.</desc>
-    <category lang="es">Drama / 2016</category>
+  <programme start="20261210200000 -0500" stop="20261210214000 -0500" channel="StudioUniversal.co">
+    <title lang="es">Testigo de Navidad</title>
+    <desc lang="es">Una detective privada respetable llamada Jessie se infiltra para proteger a dos personas en el programa de protección de testigos.</desc>
+  </programme>
+  <programme start="20261210214000 -0500" stop="20261210231500 -0500" channel="StudioUniversal.co">
+    <title lang="es">Navigating Christmas</title>
+    <desc lang="es">Melanie, recientemente divorciada, y su hijo Jason visitan una isla remota en Navidad, solo para encontrarse manejando un faro real en funcionamiento donde ella se conecta con el lindo dueño.</desc>
+  </programme>
+  <programme start="20261210231500 -0500" stop="20261211004500 -0500" channel="StudioUniversal.co">
+    <title lang="es">Navidad en el Plaza</title>
+    <desc lang="es">Cuando la historiadora Jessica es contratada para crear la exhibición navideña del distrito comercial, ella encuentra algo más que datos, fechas y restos al formar equipo con el guapo decorador Nick.</desc>
   </programme>
   <programme start="20261208052000 -0500" stop="20261208072300 -0500" channel="TCM.co">
     <title lang="es">Bullitt</title>
@@ -58875,18 +57935,6 @@
     <title lang="es">Espías en manada</title>
     <desc lang="es">Vladimir y Héctor, dos agentes secretos que se oponen en todos los sentidos, intentan recuperar un material de alto secreto robado por intrusos desconocidos.</desc>
     <category lang="es">SpyciesAnimación / 2019 / 5.3</category>
-  </programme>
-  <programme start="20261208043000 -0500" stop="20261208050000 -0500" channel="TeleVid.co">
-    <title lang="es">La hija predilecta</title>
-    <desc lang="es">Una mirada a la figura de María en la doctrina católica, quien representa la figura modelo de devoción a Dios.</desc>
-  </programme>
-  <programme start="20261208050000 -0500" stop="20261208052000 -0500" channel="TeleVid.co">
-    <title lang="es">Laudes</title>
-    <desc lang="es">Programa en el que se reza la liturgia de las horas, más conocida por la Iglesia Católica como la oración que abre el día.</desc>
-  </programme>
-  <programme start="20261208052000 -0500" stop="20261208053000 -0500" channel="TeleVid.co">
-    <title lang="es">Red de amigos</title>
-    <desc lang="es">Espacio que propicia el acercamiento al televidente con oraciones y donaciones.</desc>
   </programme>
   <programme start="20261208053000 -0500" stop="20261208060000 -0500" channel="TeleVid.co">
     <title lang="es">Un Nuevo Despertar</title>
@@ -59311,11 +58359,6 @@
   <programme start="20261210234500 -0500" stop="20261211000000 -0500" channel="TeleVid.co">
     <title lang="es">Oración de la noche</title>
     <desc lang="es">Un espacio para crecer espiritualmente y acercarse al Señor, tomando un momento durante la noche para orar.</desc>
-  </programme>
-  <programme start="20261208043000 -0500" stop="20261208050000 -0500" channel="Teleantioquia.co">
-    <title lang="es">Doc una consultica</title>
-    <desc lang="es">Un programa que aborda diversso tópicos vinculados al ámbito de la salud junto a profesionales. Desde nutrición hasta cambio climático, el espacio amplía el conocimiento médico del público para promover un estilo de vida más sano.</desc>
-    <category lang="es">Salud</category>
   </programme>
   <programme start="20261208050000 -0500" stop="20261208060000 -0500" channel="Teleantioquia.co">
     <title lang="es">Lo que no dijimos</title>
@@ -59917,11 +58960,6 @@
     <desc lang="es">Un espacio seguro donde puedas aclarar tus dudas, expresar tus sentimientos y encontrar consuelo. En cada episodio exploraremos temas profundos de salud mental con claridad y cercanía, y estaremos listos para escucharte y apoyarte.</desc>
     <category lang="es">Salud</category>
   </programme>
-  <programme start="20261208043000 -0500" stop="20261208053000 -0500" channel="Telecafe.co">
-    <title lang="es">Conexión vital</title>
-    <desc lang="es">Espacio dedicado a la salud, en el que doctores tratarán diversos contenidos y recomendarán tratamientos y productos naturales. Además, expondrán sus conocimientos y experiencias para informar sobre la prevención de enfermedades.</desc>
-    <category lang="es">Salud</category>
-  </programme>
   <programme start="20261208053000 -0500" stop="20261208060000 -0500" channel="Telecafe.co">
     <title lang="es">Santo Rosario</title>
     <desc lang="es">Rezo del Santo Rosario y recorrida por diferentes templos.</desc>
@@ -60465,16 +59503,6 @@
     <title lang="es">Latidos del campo</title>
     <desc lang="es">Una docuserie que recorre las historias, los saberes y las transformaciones del campo colombiano. Descubre el trabajo de nuestros campesinos, las prácticas tradicionales, las innovaciones sostenibles y las nuevas generaciones.</desc>
     <category lang="es">Agro</category>
-  </programme>
-  <programme start="20261208043000 -0500" stop="20261208050000 -0500" channel="Telecaribe.co">
-    <title lang="es">Terraza Caribe</title>
-    <desc lang="es">A través de viajes a municipios de la región colombiana, estas crónicas muestran los materiales de construcción que utilizan sus habitantes para armar sus viviendas y explora la arquitectura patrimonial de la región.</desc>
-    <category lang="es">Episodio 1</category>
-  </programme>
-  <programme start="20261208050000 -0500" stop="20261208053000 -0500" channel="Telecaribe.co">
-    <title lang="es">Músicos de mi tierra</title>
-    <desc lang="es">Un programa que descubre el talento de músicos y artistas colombianos para visibilizar su arte. El público podrá conocer a bandas y cantantes de diversas regiones del país.</desc>
-    <category lang="es">Episodio 15</category>
   </programme>
   <programme start="20261208053000 -0500" stop="20261208060000 -0500" channel="Telecaribe.co">
     <title lang="es">Son Caribe</title>
@@ -61249,9 +60277,6 @@
     <desc lang="es">No te pierdas de la programación más divertida que te hará reír a carcajadas.</desc>
     <category lang="es">Comedia</category>
   </programme>
-  <programme start="20261208034500 -0500" stop="20261208044000 -0500" channel="Telehit.co">
-    <title lang="es">Double play</title>
-  </programme>
   <programme start="20261208044000 -0500" stop="20261208053500 -0500" channel="Telehit.co">
     <title lang="es">Rocool-A</title>
   </programme>
@@ -61521,12 +60546,6 @@
   </programme>
   <programme start="20261210233500 -0500" stop="20261211003000 -0500" channel="Telehit.co">
     <title lang="es">Rocool-A</title>
-  </programme>
-  <programme start="20261208040000 -0500" stop="20261208050000 -0500" channel="Teleislas.co">
-    <title lang="es">Healthy Body</title>
-  </programme>
-  <programme start="20261208050000 -0500" stop="20261208053000 -0500" channel="Teleislas.co">
-    <title lang="es">Fitness time</title>
   </programme>
   <programme start="20261208053000 -0500" stop="20261208060000 -0500" channel="Teleislas.co">
     <title lang="es">Rumba en casa</title>
@@ -62383,9 +61402,6 @@
     <desc lang="es">El espacio para todos aquellos realizadores audiovisuales nayaritas, en el que nos platican sus experiencias en producciones de cine, haciéndonos viajar con sus cortometrajes y documentales.</desc>
     <category lang="es">Documental</category>
   </programme>
-  <programme start="20261208042000 -0500" stop="20261208051000 -0500" channel="Telemundo.co">
-    <title lang="es">La vida cambia</title>
-  </programme>
   <programme start="20261208051000 -0500" stop="20261208060000 -0500" channel="Telemundo.co">
     <title lang="es">Pasiones incontrolables</title>
   </programme>
@@ -62661,11 +61677,6 @@
   </programme>
   <programme start="20261211180500 -0500" stop="20261211190000 -0500" channel="Telemundo.co">
     <title lang="es">El autista destacado; Fuga con consecuencia</title>
-  </programme>
-  <programme start="20261208043000 -0500" stop="20261208053000 -0500" channel="Telepacifico.co">
-    <title lang="es">Mokana: desde la huella de los ancestros</title>
-    <desc lang="es">Hace un recorrido desde la huella de los ancestros, dando una imagen cercana de estas comunidades hasta la actualidad.</desc>
-    <category lang="es">Documental</category>
   </programme>
   <programme start="20261208053000 -0500" stop="20261208060000 -0500" channel="Telepacifico.co">
     <title lang="es">La ciencia de la música</title>
@@ -64701,16 +63712,6 @@
     <desc lang="es">Programa dedicado al mundo del automóvil, con exigentes test drives, nuevas tecnologías, seguridad y novedades del mercado nacional e internacional.</desc>
     <category lang="es">Automovilismo</category>
   </programme>
-  <programme start="20261208030400 -0500" stop="20261208043600 -0500" channel="TNT.co">
-    <title lang="es">Destino final 3</title>
-    <desc lang="es">La premonición de una estudiante acerca de un accidente mortal en una montaña rusa le salva la vida a ella y a unos pocos amigos. Sin embargo, no la resguardará de la Muerte, que perseguirá a aquellos que escaparon de su destino.</desc>
-    <category lang="es">Final Destination 3Thriller / 2006 / 5.8</category>
-  </programme>
-  <programme start="20261208043600 -0500" stop="20261208051100 -0500" channel="TNT.co">
-    <title lang="es">Hollywood One on One</title>
-    <desc lang="es">Disfruta de las mejores entrevistas con las personalidades de Hollywood y conoce todos los detalles de sus nuevos proyectos.</desc>
-    <category lang="es">Episodio 20</category>
-  </programme>
   <programme start="20261208051100 -0500" stop="20261208054800 -0500" channel="TNT.co">
     <title lang="es">Hollywood One on One</title>
     <desc lang="es">Disfruta de las mejores entrevistas con las personalidades de Hollywood y conoce todos los detalles de sus nuevos proyectos.</desc>
@@ -65016,12 +64017,6 @@
     <desc lang="es">Sigue los pasos de una mujer envuelta involuntariamente en un asunto muy oscuro del que sabrá salir sorprendiendo a sus captores. Así, acabará transformándose en una guerrera despiadada cuya evolución supera la lógica humana.</desc>
     <category lang="es">Acción / 2014 / 6.4</category>
   </programme>
-  <programme start="20261208035400 -0500" stop="20261208043900 -0500" channel="TNTNovelas.co">
-    <title lang="es">El chico de oro</title>
-  </programme>
-  <programme start="20261208043900 -0500" stop="20261208052400 -0500" channel="TNTNovelas.co">
-    <title lang="es">Quiéreme siempre</title>
-  </programme>
   <programme start="20261208052400 -0500" stop="20261208070000 -0500" channel="TNTNovelas.co">
     <title lang="es">Quiéreme siempre</title>
   </programme>
@@ -65321,11 +64316,6 @@
   </programme>
   <programme start="20261211184700 -0500" stop="20261211193900 -0500" channel="TNTNovelas.co">
     <title lang="es">El chico de oro</title>
-  </programme>
-  <programme start="20261208042200 -0500" stop="20261208050500 -0500" channel="TNTSeries.co">
-    <title lang="es">CSI</title>
-    <desc lang="es">El equipo de CSI se apresura para encontrar a Sara, la víctima más reciente del asesino de las miniaturas, ya que su vida corre peligro en el desierto de Las Vegas.</desc>
-    <category lang="es">Temporada 8 Episodio 1 - Muñeca muerta</category>
   </programme>
   <programme start="20261208050500 -0500" stop="20261208055000 -0500" channel="TNTSeries.co">
     <title lang="es">CSI</title>
@@ -65916,18 +64906,6 @@
     <title lang="es">CSI</title>
     <desc lang="es">El cuerpo de una mujer es encontrado en un carrito de compras, envuelto en una manta con su rostro mutilado. La mujer era una modelo llamada Ashley James.</desc>
     <category lang="es">Temporada 2 Episodio 23 - El artista del hambre</category>
-  </programme>
-  <programme start="20261208042500 -0500" stop="20261208045000 -0500" channel="Tooncast.co">
-    <title lang="es">Mansión foster para amigos imaginarios</title>
-  </programme>
-  <programme start="20261208045000 -0500" stop="20261208050000 -0500" channel="Tooncast.co">
-    <title lang="es">El campamento de Lazlo</title>
-  </programme>
-  <programme start="20261208050000 -0500" stop="20261208051100 -0500" channel="Tooncast.co">
-    <title lang="es">El campamento de Lazlo</title>
-  </programme>
-  <programme start="20261208051100 -0500" stop="20261208052200 -0500" channel="Tooncast.co">
-    <title lang="es">El campamento de Lazlo</title>
   </programme>
   <programme start="20261208052200 -0500" stop="20261208053500 -0500" channel="Tooncast.co">
     <title lang="es">El campamento de Lazlo</title>
@@ -66962,16 +65940,6 @@
   <programme start="20261210234000 -0500" stop="20261211000300 -0500" channel="Tooncast.co">
     <title lang="es">Scooby-Doo! Misterios S.A.</title>
   </programme>
-  <programme start="20261208043000 -0500" stop="20261208050000 -0500" channel="TvAgro.co">
-    <title lang="es">Vivencias</title>
-    <desc lang="es">Historias ocultas dentro de la naturaleza, situaciones vividas por los humanos dentro de la maleza, que pudieron haber tenido un desenlace fatal.</desc>
-    <category lang="es">Episodio 1</category>
-  </programme>
-  <programme start="20261208050000 -0500" stop="20261208053000 -0500" channel="TvAgro.co">
-    <title lang="es">Al día con el agro</title>
-    <desc lang="es">Un magazine dedicado a la actualidad del agro en Colombia con todo lo que tenés que saber del campo y la agricultura.</desc>
-    <category lang="es">Agro</category>
-  </programme>
   <programme start="20261208053000 -0500" stop="20261208060000 -0500" channel="TvAgro.co">
     <title lang="es">Transformadores de campo</title>
     <desc lang="es">El esfuerzo y el trabajo en equipo hacen de la tierra y el campo un santuario donde se goza de la naturaleza y el aire puro.</desc>
@@ -67887,9 +66855,6 @@
     <desc lang="es">Descubra todas las actividades del sector agropecuario en Colombia. Los productores pecuarios y agrícolas podrán ver temas variados.</desc>
     <category lang="es">Agro</category>
   </programme>
-  <programme start="20261208015000 -0500" stop="20261208043500 -0500" channel="TVE.co">
-    <title lang="es">La hora de La 1</title>
-  </programme>
   <programme start="20261208043500 -0500" stop="20261208063500 -0500" channel="TVE.co">
     <title lang="es">Mañaneros 360</title>
   </programme>
@@ -68084,11 +67049,6 @@
   </programme>
   <programme start="20261210230000 -0500" stop="20261211013000 -0500" channel="TVE.co">
     <title lang="es">El Perro Andaluz by Manu Sanch</title>
-  </programme>
-  <programme start="20261208040000 -0500" stop="20261208050000 -0500" channel="TyCSports.co">
-    <title lang="es">Sportia</title>
-    <desc lang="es">Espacio informativo que recorre los entrenamientos de los equipos de la Liga Profesional con móviles en vivo, las voces de los protagonistas y todas las novedades de la mañana.</desc>
-    <category lang="es">Sportia</category>
   </programme>
   <programme start="20261208050000 -0500" stop="20261208060000 -0500" channel="TyCSports.co">
     <title lang="es">Sportia</title>
@@ -68415,9 +67375,6 @@
     <desc lang="es">Espacio informativo que recorre los entrenamientos de los equipos de la Liga Profesional con móviles en vivo, las voces de los protagonistas y todas las novedades de la mañana.</desc>
     <category lang="es">Sportia</category>
   </programme>
-  <programme start="20261208043000 -0500" stop="20261208050000 -0500" channel="UniversalCinema.co">
-    <title lang="es">Hollywood on Set</title>
-  </programme>
   <programme start="20261208050000 -0500" stop="20261208063000 -0500" channel="UniversalCinema.co">
     <title lang="es">Trolls 2: Gira mundial</title>
   </programme>
@@ -68582,12 +67539,6 @@
   </programme>
   <programme start="20261211183000 -0500" stop="20261211200000 -0500" channel="UniversalCinema.co">
     <title lang="es">Trolls 2: Gira mundial</title>
-  </programme>
-  <programme start="20261208040000 -0500" stop="20261208044500 -0500" channel="UniversalCrime.co">
-    <title lang="es">Dr. Fraude</title>
-  </programme>
-  <programme start="20261208044500 -0500" stop="20261208053000 -0500" channel="UniversalCrime.co">
-    <title lang="es">La mujer equivocada</title>
   </programme>
   <programme start="20261208053000 -0500" stop="20261208061500 -0500" channel="UniversalCrime.co">
     <title lang="es">Búsqueda desesperada</title>
@@ -68931,9 +67882,6 @@
   <programme start="20261211181500 -0500" stop="20261211190000 -0500" channel="UniversalCrime.co">
     <title lang="es">Muerte en aguas poco profundas</title>
   </programme>
-  <programme start="20261208040000 -0500" stop="20261208045000 -0500" channel="UniversalPremiere.co">
-    <title lang="es">Morir lo cambia todo</title>
-  </programme>
   <programme start="20261208045000 -0500" stop="20261208054000 -0500" channel="UniversalPremiere.co">
     <title lang="es">No es cáncer</title>
   </programme>
@@ -69257,11 +68205,6 @@
   </programme>
   <programme start="20261211181500 -0500" stop="20261211190000 -0500" channel="UniversalPremiere.co">
     <title lang="es">Gatillo fácil</title>
-  </programme>
-  <programme start="20261208043000 -0500" stop="20261208051500 -0500" channel="UniversalTV.co">
-    <title lang="es">Chicago Med</title>
-    <desc lang="es">Halstead y Cuevas luchan por diagnosticar a un paciente con un trastorno raro. El personal de CFD y Med trabaja para liberar a un padre paranoico atrapado en la sala de resonancia magnética. Tanaka-Reed recibe un control de ego.</desc>
-    <category lang="es">Temporada 8 Episodio 16 - Lo que ves, no siempre es lo que obtienes</category>
   </programme>
   <programme start="20261208051500 -0500" stop="20261208060000 -0500" channel="UniversalTV.co">
     <title lang="es">La ley y el orden: UVE</title>
@@ -69818,16 +68761,6 @@
     <desc lang="es">Kidd tiene un atisbo de la caótica vida personal de Carver. Mouch y Herrmann reciben un regalo inesperado.</desc>
     <category lang="es">Temporada 11 Episodio 4 - El centro del universo</category>
   </programme>
-  <programme start="20261208043000 -0500" stop="20261208050000 -0500" channel="Univision.co">
-    <title lang="es">Programa pagado</title>
-    <desc lang="es">Espacio dedicado a la publicidad de productos comerciales patrocinados por diferentes compañías.</desc>
-    <category lang="es">Publicidad</category>
-  </programme>
-  <programme start="20261208050000 -0500" stop="20261208053000 -0500" channel="Univision.co">
-    <title lang="es">Vecinos</title>
-    <desc lang="es">La interrelación de los vecinos es la base para la creación de conflictos y se retratan con ello todos los pequeños grandes problemas del vivir en condominio.</desc>
-    <category lang="es">Comedia</category>
-  </programme>
   <programme start="20261208053000 -0500" stop="20261208060000 -0500" channel="Univision.co">
     <title lang="es">Noticiero N+ Univisión - Edición nocturna</title>
     <desc lang="es">Cobertura exhaustiva de las últimas noticias y los titulares más importantes del día, con análisis de expertos, reportajes y comentarios en profundidad para mantenerte informado a medida que se desarrollan los acontecimientos.</desc>
@@ -70288,12 +69221,6 @@
     <desc lang="es">Se llevarán a cabo las Mañanitas tradicionales en la que los artistas suman sus oraciones convertidas en canto, a millones de peregrinos que estarán saludando a la reina espiritual de los mexicanos.</desc>
     <category lang="es">Religioso</category>
   </programme>
-  <programme start="20261208040000 -0500" stop="20261208044500 -0500" channel="USANetwork.co">
-    <title lang="es">Presión</title>
-  </programme>
-  <programme start="20261208044500 -0500" stop="20261208053000 -0500" channel="USANetwork.co">
-    <title lang="es">Plan de escape</title>
-  </programme>
   <programme start="20261208053000 -0500" stop="20261208060000 -0500" channel="USANetwork.co">
     <title lang="es">Hollywood on Set</title>
   </programme>
@@ -70609,9 +69536,6 @@
   <programme start="20261211181000 -0500" stop="20261211190000 -0500" channel="USANetwork.co">
     <title lang="es">Cuestiones del corazón</title>
   </programme>
-  <programme start="20261208040000 -0500" stop="20261208050000 -0500" channel="VePlusTV.co">
-    <title lang="es">Casos de Familia</title>
-  </programme>
   <programme start="20261208050000 -0500" stop="20261208060000 -0500" channel="VePlusTV.co">
     <title lang="es">Amorcito Corazón</title>
   </programme>
@@ -70812,16 +69736,6 @@
   </programme>
   <programme start="20261210230000 -0500" stop="20261211000000 -0500" channel="VePlusTV.co">
     <title lang="es">Lejana como el viento</title>
-  </programme>
-  <programme start="20261208042600 -0500" stop="20261208045000 -0500" channel="WarnerChannel.co">
-    <title lang="es">Dos hombres y medio</title>
-    <desc lang="es">La casa de Charlie se convertirá en una escena del crimen y un equipo de científicos forenses llegará para descubrir la verdad.</desc>
-    <category lang="es">Temporada 5 Episodio 17 - El pescado en la gaveta</category>
-  </programme>
-  <programme start="20261208045000 -0500" stop="20261208051300 -0500" channel="WarnerChannel.co">
-    <title lang="es">Dos hombres y medio</title>
-    <desc lang="es">Charlie sale con una autora de autoayuda que es mucho mayor que él, tiene un hijo de 32 años y trata a Charlie más como un hijo que como un novio. Mientras tanto, Jake intenta escribir un informe del libro durante el fin de semana.</desc>
-    <category lang="es">Temporada 5 Episodio 18 - Si mi agujero pudiera hablar</category>
   </programme>
   <programme start="20261208051300 -0500" stop="20261208053600 -0500" channel="WarnerChannel.co">
     <title lang="es">Dos hombres y medio</title>
@@ -71388,9 +70302,6 @@
     <desc lang="es">Sheldon y Amy experimentan con sus amigos sembrando un chisme, mientras que Howard da un paso importante en su relación con Bernadette.</desc>
     <category lang="es">Temporada 4 Episodio 20 - La germinación de las hierbas de jardín</category>
   </programme>
-  <programme start="20261208040000 -0500" stop="20261208050000 -0500" channel="WinSports.co">
-    <title lang="es">Atlético Bucaramanga vs. América de Cali</title>
-  </programme>
   <programme start="20261208050000 -0500" stop="20261208060000 -0500" channel="WinSports.co">
     <title lang="es">Atlético Bucaramanga vs. América de Cali</title>
   </programme>
@@ -71528,9 +70439,6 @@
   </programme>
   <programme start="20261211160000 -0500" stop="20261211193000 -0500" channel="WinSports.co">
     <title lang="es">Saque largo</title>
-  </programme>
-  <programme start="20261208030000 -0500" stop="20261208050000 -0500" channel="WinSports+.co">
-    <title lang="es">Liga II 2025: Junior vs. Atlético Nacional</title>
   </programme>
   <programme start="20261208050000 -0500" stop="20261208070000 -0500" channel="WinSports+.co">
     <title lang="es">Copa Mustang 1998: Millonarios vs. Deportivo Cali</title>
@@ -71690,11 +70598,6 @@
   </programme>
   <programme start="20261211173000 -0500" stop="20261211193000 -0500" channel="WinSports+.co">
     <title lang="es">Medio tiempo</title>
-  </programme>
-  <programme start="20261208043000 -0500" stop="20261208053000 -0500" channel="Zoom.co">
-    <title lang="es">Encuadre Iberoamericano</title>
-    <desc lang="es">Plataforma televisiva que difunde los logros de la producción cinematográfica en Iberoamérica y contribuye al intercambio, difusión y distribución de estas obras entre los países de la región, incluidos España y Portugal.</desc>
-    <category lang="es">Documental</category>
   </programme>
   <programme start="20261208053000 -0500" stop="20261208060000 -0500" channel="Zoom.co">
     <title lang="es">Viva la U</title>
